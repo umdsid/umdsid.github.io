@@ -1,193 +1,31 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Siddharth Sharma — Mathematical Biologist">
-<title>Siddharth Sharma | Mathematical Biologist</title>
-<link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Siddharth Sharma — mathematical biology and the statistical physics of biological information: spatial genomics, neural architecture, stochastic inference and physiological function." name="description"/>
+<meta content="Siddharth Sharma" name="author"/>
+<title>Siddharth Sharma | Mathematical Biology</title>
+<link href="styles.css" rel="stylesheet"/>
 </head>
-<body><main>
-<section class="epigraph">
-<p class="sanskrit" lang="sa">बहुभिर्विप्रलापैः किं त्रैलोक्ये सचराचरे ।<br>यत्किञ्चिद्वस्तु तत्सर्वं गणितेन विना न हि ॥</p>
-<p class="translation">Why say more? Whatever exists in the three worlds,<br>moving or unmoving, has mathematics within it.</p>
-<p class="source">— Mahāvīrācārya, <em>Gaṇitasārasaṅgraha</em>, 1.16</p>
-</section><div class="rule"></div>
-
-<section class="site-shell" id="about">
-<div class="introduction">
-<p>I am a mathematical biologist and computational scientist interested in how living systems organize, transmit, and control information. My research moves between mathematical theory and biological measurement, from spatial transcriptomics and three-dimensional tissue mapping to stochastic networks and the geometry of neural population dynamics. I am particularly interested in how molecular state, spatial organization, and network architecture combine to produce larger-scale biological dynamics, communication, and control.</p>
-<p>My work draws on spatial omics, computational neuroscience, network science, stochastic processes, optimal transport, information geometry, and geometric measure theory. Across these areas, I develop computational methods that connect high-dimensional biological measurements to interpretable mathematical structure. A recurring question is whether biological efficiency lies not only in the properties of individual components, but in the architecture of their interactions. Ultimately, I aim to identify principles of biological organization that can inform both mechanistic biology and new learning systems.</p>
-</div>
-<nav class="primary-nav"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#software">Software</a><a href="#contact">Contact</a></nav>
-</section>
-
-<section class="content-section" id="research">
-<header class="section-heading"><p class="section-kicker">Research</p><div><h1>Mathematical organization in living systems</h1><p class="section-lede">I study how biological systems build large-scale organization from local interactions: how information propagates, how sparse networks coordinate physiology, and how tissue relationships change with observational scale.</p></div></header>
-
-<article class="research-item"><div class="research-number">01</div><div><h2>Geometry and stochastic dynamics of biological information</h2><p class="question">How should information propagation in a living network be represented mathematically?</p><p>I develop stochastic and geometric descriptions of collective biological dynamics, particularly neural population activity. Current work constructs causal avalanches from networks of càdlàg processes and studies their realizations in physical spacetime and information space. The program connects causal event graphs and random measures with information geometry, affine line families, multiscale incidence geometry, and Kakeya-type questions.</p><p class="methods">Stochastic processes · random measures · information geometry · geometric measure theory</p></div></article>
-
-<article class="research-item"><div class="research-number">02</div><div><h2>Network architecture, physiology and control</h2><p class="question">How can sparse biological networks coordinate physiology across large spatial scales?</p><p>I study neural and neurovascular networks as architectures for distributed sensing, communication, and control. Using neural population recordings, three-dimensional human kidney imaging, network inference, and physiological modeling, I investigate how heterogeneous connectivity allows local units to influence larger-scale state. Current work asks whether heavy-tailed innervation provides a scalable access architecture shared across brain and kidney without treating heavy-tailed structure as automatic evidence of equilibrium criticality.</p><p class="methods">Network science · computational neuroscience · connectomics · nonequilibrium control</p></div></article>
-
-<article class="research-item"><div class="research-number">03</div><div><h2>Multiscale organization of spatial tissue</h2><p class="question">What persists, and what reorganizes, when biological tissue is represented across scale?</p><p>I develop computational frameworks for spatial transcriptomics that preserve relationships among molecular state, tissue geometry, topology, mechanics, and directional intercellular communication as cellular organization is represented across scale. SUTRA—Spatial Unified Transcriptomic Reconstruction and Analysis (सूत्र)—constructs an auditable multiscale hierarchy while retaining cellular ancestry and biological provenance. The framework uses pooled contextual scales together with specimen-local decisions, allowing shared structure to be compared across tissues without erasing specimen-specific biological organization.</p><p class="methods">Spatial transcriptomics · tissue mechanics · directed communication · multiscale statistics</p></div></article>
-
-<aside class="direction"><p class="direction-label">Longer-term direction</p><p>These programs converge on a broader question: whether mathematical principles found in living systems—sparse heterogeneous access, causal propagation, multiscale representation, and distributed control—can provide foundations for learning architectures that operate under stringent physical and energetic constraints.</p></aside>
-</section>
-
-<section class="content-section" id="publications">
-<header class="section-heading"><p class="section-kicker">Publications</p><div><h1>Selected and recent work</h1><p class="section-lede">Published work and current manuscripts spanning mathematical biology, stochastic geometry, network physiology, and spatial tissue organization.</p></div></header>
-
-<div class="pub-group"><h2>Current manuscripts</h2><div>
-<article class="publication"><span>2026</span><div><h3>Avalanche Geometry in Networks of RCLL Processes II</h3><p>Siddharth Sharma and Doron Levy</p><small>MANUSCRIPT</small><p class="note">Information-geometric realization of causal avalanches; sticky affine tube families, directional completeness, and Kakeya-type geometry.</p></div></article>
-<article class="publication"><span>2026</span><div><h3>Avalanche Geometry in Networks of RCLL Processes</h3><p>Siddharth Sharma and Doron Levy</p><small>MANUSCRIPT</small><p class="note">A measurable stochastic framework from càdlàg network paths to directed causal event graphs, avalanches, and physical spacetime tubes.</p></div></article>
-<article class="publication"><span>2026</span><div><h3>SUTRA (सूत्र): tissue-constrained multiscale reconstruction of spatial transcriptomic organization</h3><p>Siddharth Sharma and Sanjay Jain</p><small>MANUSCRIPT</small><p class="note">Specimen-local, provenance-preserving reconstruction of molecular, geometric, mechanical, topological, and directional tissue organization across scale.</p></div></article>
-<article class="publication"><span>2026</span><div><h3>Is organ innervation heavy-tailed? From neural connectomes to kidney neurovascular networks</h3><p>Siddharth Sharma and Sanjay Jain</p><small>MANUSCRIPT</small><p class="note">Tests heavy-tailed innervation as a sparse heterogeneous access architecture linking local events to organ-scale physiological state.</p></div></article>
-</div></div>
-
-<div class="pub-group"><h2>Published &amp; preprint</h2><div>
-<article class="publication"><span>2025</span><div><h3>Three-dimensional multiscalar neurovascular nephron connectivity map of the human kidney across the lifespan</h3><p><em>Nature Communications</em> 16, 5161</p><small><a href="https://doi.org/10.1038/s41467-025-60435-8">PUBLISHED PAPER ↗</a></small><p class="note">Three-dimensional human kidney mapping of nephron, vascular, and neural organization across development, aging, and disease.</p></div></article>
-<article class="publication"><span>2026</span><div><h3>NetTracer3D: A tool for network analysis of 3D spatial maps</h3><p>Lauren McLaughlin, Mihael Curic, Siddharth Sharma, Rosana Salamon, Masahiro Yamaguchi, Laura M. Lopez, Tarek M. El-Achkar, Adrian R. Gomez, and Sanjay Jain</p><small>SUBMITTED · NATURE METHODS</small><p class="note">Computational analysis of network organization in three-dimensional spatial tissue maps.</p></div></article>
-<article class="publication"><span>2012</span><div><h3>Effect of charge asymmetry and charge screening on structure of superlattices formed by oppositely charged colloidal particles</h3><p>Siddharth Sharma and Sathyanarayana Punnathanam</p><small><a href="https://doi.org/10.1063/1.3700226">JOURNAL OF CHEMICAL PHYSICS ↗</a></small></div></article>
-</div></div>
-</section>
-
-
-<section class="content-section compact-section" id="education">
-<header class="section-heading">
-<p class="section-kicker">Education</p>
-<div>
-<h1>Training across mathematics, biophysics, and engineering</h1>
-<p class="section-lede">My training began in chemical engineering and statistical mechanics and developed toward inverse problems, stochastic dynamics, and mathematical biology.</p>
-</div>
-</header>
-
-<div class="timeline">
-<article class="timeline-item">
-<div class="timeline-date">2023</div>
-<div>
-<h2>Ph.D. in Biophysics</h2>
-<p class="institution">University of Maryland, College Park · Department of Mathematics</p>
-<p>Dissertation: <em>Inference and Control in Networks Far From Equilibrium</em>. Advisor: Doron Levy.</p>
-</div>
-</article>
-
-<article class="timeline-item">
-<div class="timeline-date">2011</div>
-<div>
-<h2>M.S.E. in Chemical Engineering</h2>
-<p class="institution">Indian Institute of Science, Bengaluru</p>
-<p>Research in statistical mechanics and phase behavior of charged colloidal systems.</p>
-</div>
-</article>
-
-<article class="timeline-item">
-<div class="timeline-date">2008</div>
-<div>
-<h2>B.Tech. in Chemical Engineering</h2>
-<p class="institution">Guru Gobind Singh Indraprastha University, Delhi</p>
-<p>Undergraduate research in partial differential equation models of surface diffusion; Best Undergraduate Thesis Award.</p>
-</div>
-</article>
-</div>
-</section>
-
-<section class="content-section compact-section" id="experience">
-<header class="section-heading">
-<p class="section-kicker">Experience</p>
-<div>
-<h1>Computational biology from cells to networks</h1>
-<p class="section-lede">My research combines method development with biological data analysis, imaging, mathematical modeling, and collaborative experimental science.</p>
-</div>
-</header>
-
-<div class="timeline">
-<article class="timeline-item">
-<div class="timeline-date">2023—present</div>
-<div>
-<h2>Postdoctoral Research Associate · Systems Biology</h2>
-<p class="institution">Washington University School of Medicine · Jain Lab</p>
-<p>Computational and mathematical analysis of human kidney organization using three-dimensional microscopy, spatial transcriptomics, network representations, and physiological modeling. Current work spans spatial-omics methodology, neurovascular–glomerular connectivity, tissue-scale network organization, and models of neural control of renal physiology.</p>
-</div>
-</article>
-
-<article class="timeline-item">
-<div class="timeline-date">2022—2023</div>
-<div>
-<h2>Postdoctoral Research Associate · Computational Neuroscience</h2>
-<p class="institution">Washington University School of Medicine</p>
-<p>Whole-brain calcium-imaging analysis of zebrafish neural population dynamics across natural sleep, induced sleep, and sleep deprivation. Developed computational workflows for motion correction, signal deconvolution, neuronal avalanche analysis, and mechanistic modeling of collective neural dynamics.</p>
-</div>
-</article>
-
-<article class="timeline-item">
-<div class="timeline-date">2014—2022</div>
-<div>
-<h2>Instructor and Graduate Teaching Assistant</h2>
-<p class="institution">University of Maryland, College Park · Mathematics and Information Studies</p>
-<p>Instructor of record for differential equations, applied probability and statistics, introductory statistics, and scientific computing; teaching and mentoring across mathematics, statistics, programming, and quantitative modeling.</p>
-</div>
-</article>
-</div>
-</section>
-
-<section class="content-section compact-section" id="software">
-<header class="section-heading">
-<p class="section-kicker">Software &amp; Methods</p>
-<div>
-<h1>Computational frameworks for spatial and dynamical biology</h1>
-<p class="section-lede">I build research software around the mathematical objects required by a biological problem, with an emphasis on reproducibility, interpretable structure, and explicit provenance.</p>
-</div>
-</header>
-
-<div class="software-grid">
-<article>
-<h2>SUTRA <span class="dev-status">active development</span></h2>
-<p><strong>Spatial Unified Transcriptomic Reconstruction and Analysis.</strong> A multiscale framework for following molecular, geometric, topological, mechanical, and directional tissue organization while retaining specimen identity and cellular ancestry.</p>
-<p class="methods">Python · spatial transcriptomics · graph methods · optimal transport · multiscale statistics</p>
-</article>
-
-<article>
-<h2>3D tissue network analysis</h2>
-<p>Computational pipelines for converting volumetric microscopy into analyzable tissue networks, including segmentation, registration, feature extraction, spatial graph construction, community structure, and network statistics.</p>
-<p class="methods">Python · light-sheet microscopy · computer vision · spatial graphs</p>
-</article>
-
-<article>
-<h2>Neural population dynamics</h2>
-<p>Analysis and simulation tools for causal avalanches, calcium-imaging time series, stochastic neural networks, directed connectivity, and finite-size cascade statistics.</p>
-<p class="methods">Python · CaImAn · stochastic processes · network dynamics</p>
-</article>
-
-<article>
-<h2>Mathematical modeling</h2>
-<p>Methods for inverse problems, stochastic dynamical systems, optimal transport between structured biological states, nonequilibrium network models, and mechanistic models of distributed physiological control.</p>
-<p class="methods">NumPy · SciPy · PyTorch · TensorFlow · MATLAB · R · C++</p>
-</article>
-</div>
-</section>
-
-<section class="content-section contact-section" id="contact">
-<header class="section-heading">
-<p class="section-kicker">Contact</p>
-<div>
-<h1>Research, collaboration, and correspondence</h1>
-<p class="section-lede">I am based at Washington University School of Medicine in Saint Louis.</p>
-</div>
-</header>
-
-<div class="contact-grid">
-<div>
-<p class="contact-label">Email</p>
-<p><a href="mailto:siddharths@wustl.edu">siddharths@wustl.edu</a></p>
-</div>
-<div>
-<p class="contact-label">Current affiliation</p>
-<p>Washington University School of Medicine<br>Saint Louis, Missouri</p>
-</div>
-</div>
-
-<footer class="site-footer">
-<p>Siddharth Sharma · Mathematical Biology · Computational Neuroscience · Spatial Omics</p>
-<p><a href="#about">Back to top ↑</a></p>
-</footer>
-</section>
-</main></body></html>
+<body>
+<header class="topbar" id="top"><a class="brand" href="#top">Siddharth Sharma</a><nav aria-label="Primary navigation"><a href="#vision">Vision</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Background</a><a href="#software">Software</a><a href="#interests">Interests</a><a href="CV_2026.pdf">CV ↗</a></nav></header>
+<main>
+<section aria-label="Epigraph" class="epigraph"><p class="sanskrit" lang="sa">बहुभिर्विप्रलापैः किं त्रैलोक्ये सचराचरे ।<br/>यत्किञ्चिद्वस्तु तत्सर्वं गणितेन विना न हि ॥</p><p class="translation">Why say more? Whatever exists in the three worlds,<br/>moving or unmoving, has mathematics within it.</p><p class="source">— Mahāvīrācārya, <em>Gaṇitasārasaṅgraha</em>, 1.16</p></section>
+<section class="hero" id="about"><p class="kicker">Mathematical biology   /   Computational genomics</p><h1>Siddharth Sharma, Ph.D.</h1><p class="hero-lede">Mathematical Biology</p><div class="hero-body"><div><p>How does genomic information, interpreted within a fluctuating physical environment, give rise to tissue architecture and physiological function?</p><p>I am a mathematical biologist interested in the statistical physics of biological information. My central research program in spatial and computational genomics connects genomic regulation with tissue architecture, neural dynamics and organ physiology through mathematical models and statistical inference. My work begins at the finest experimentally supported scale, extracts the maximum identifiable information from existing measurements, and uses targeted multimodal experiments to resolve the mechanisms that remain unknown.</p><p>I draw on statistical physics, applied mathematics, statistics, optimal transport and experimental volumetric microscopy to develop physically interpretable models of living systems.</p></div><aside class="hero-aside"><p class="kicker">Research materials</p><a href="CV_2026.pdf">Curriculum vitae (PDF) ↗</a><a href="https://github.com/umdsid">GitHub ↗</a><a href="https://github.com/umdsid/SUTRA">SUTRA software ↗</a><a href="mailto:siddharths@wustl.edu">Email ↗</a></aside></div></section>
+<section aria-label="Research program overview" class="research-map" id="vision"><p class="kicker">Research vision</p><h2>From genomic regulation to collective physiological function</h2><p>Three interconnected research aims: recover the physical organization of genomic data, infer nonequilibrium information processing, and integrate complementary molecular and physiological observations.</p><figure class="vision-figure"><a href="research_framework_full.jpg"><img alt="Conceptual framework connecting multimodal spatial data, SUTRA physical graphs and inference of genomic and physiological responses" height="481" src="research_framework.jpg" width="1536"/></a><figcaption>Proposed framework · AI-assisted conceptual illustration, not experimental evidence. Mechanics may be inferred; hierarchy levels are illustrative and currents require kinetic observations. <a href="research_framework_full.jpg">Full schematic ↗</a></figcaption></figure><div class="map-grid vision-grid"><a href="#sutra"><span>01 · Representation</span><strong>Spatial genomics &amp; data utility</strong><small>SUTRA · Multiscale physical organization</small></a><a href="#hnscc"><span>02 · Inference</span><strong>Statistical field theory</strong><small>HNSCC · Molecular collective dynamics</small></a><a href="#physiology"><span>03 · Integration</span><strong>Neural–genomic physiology</strong><small>Light-sheet anatomy · Regulatory state · Function</small></a><a href="#avalanche"><span>04 · Mathematical foundations</span><strong>Geometry of information propagation</strong><small>Avalanches · Nonequilibrium inference</small></a></div><p class="map-note">Use existing data first; acquire complementary observations when they resolve a specific missing observable.</p></section><section class="section" id="research"><header class="section-heading"><p class="kicker">Research</p><div><h2>Mathematical biology of genomic information</h2><p class="lede">How do local molecular programs and physical interactions generate collective organization across scales?</p></div></header>
+<article class="research-item" id="sutra"><div class="index">01 / Primary direction</div><div><h3>Multiscale statistical genomics</h3><p class="question">How is molecular information organized across tissue scales?</p><p>SUTRA—Spatial Unified Transcriptomic Reconstruction and Analysis (सूत्र)—is a flagship outcome of my work over the past three years. Spatial transcriptomics identifies molecular states and their locations; SUTRA asks how their physical relationships assemble into higher-order tissue organization. Starting at Level 0 with segmented cells at measured coordinates and the joint molecular and mechanically informed state of spatial mechano-transcriptomics, it constructs specimen-local graphs across physical interfaces, evaluates molecular, geometric, topological, mechanical and directional communication evidence, and recursively consolidates compatible units while preserving exact cellular ancestry. Inferred mechanical descriptors retain their reliability and are not direct force measurements.</p><p>Across five public Xenium sections of healthy and diseased brain and kidney, the study identifies spatially coherent collective recruitment and higher-level organization that persists within a tested parameter envelope. Gromov–Wasserstein optimal transport compares independently constructed tissue hierarchies without assuming one-to-one correspondence, revealing disease-associated relational territories linked to vascular–stromal and extracellular-matrix programs in papillary renal cell carcinoma, reactive and stress-associated programs in Alzheimer’s disease, and neuronal and synaptic programs in glioblastoma.</p><p>Spatially held-out interface persistence prediction in healthy brain increases from AUC 0.530 with geometry alone to 0.842 with topology and mechanically informed features (nondiseased kidney: 0.645 to 0.694). These are predictions of reconstructed hierarchy outcomes, not temporal growth or independent clinical outcomes. The accompanying mathematical supplement specifies the construction, invariants, perturbation bounds, null models and reproducibility checks.</p><p>My next objective is to extend this framework to direct volumetric RNA measurements, section-based molecular reconstruction, light-sheet anatomy and time-resolved physiological imaging. Exact cellular ancestry, explicit physical interfaces, reliability-aware evidence and relational comparison offer a foundation for combining measurements at different resolutions while tracking uncertainty. This is a proposed extension, not a demonstrated 3D capability of the current manuscript.</p><p><strong>Data utility and resolution.</strong> The targeted panels used in SUTRA already constrain meaningful collective organization. I aim to extract the maximum identifiable information from existing public datasets, test the sufficiency of molecular coverage and spatial sampling, and seek additional measurements when they resolve a specific missing observable. The physical representation starts at the finest supported resolution and can be extended to subcellular scales as suitable measurements become available. New volumetric and time-resolved measurements complement, rather than replace, this data-first strategy.</p><p class="methods">Spatial transcriptomics · tissue geometry · multiscale statistics · Gromov–Wasserstein geometry</p><p class="links"><a href="https://github.com/umdsid/SUTRA">Software and publication sources ↗</a> <a href="https://github.com/umdsid/SUTRA/releases/tag/supplementary-videos-v1">Supplementary movies ↗</a><span id="sutra-release-research"></span></p></div></article>
+<article class="research-item" id="hnscc"><div class="index">02 / Primary direction</div><div><h3>Stochastic field theory and inverse problems in cancer genomics</h3><p class="question">Can collective molecular programs explain the geometry and fluctuations of pathological tissue interfaces?</p><p>My independent research uses head and neck squamous cell carcinoma as a model system for connecting spatial gene expression to tumor–stroma interface roughness and fluctuation spectra. I develop molecularly conditioned stochastic graph operators, covariance-based inverse methods, and spatially grounded learning models, assessed against conventional statistical baselines under patient-held-out validation. The aim is to identify reproducible molecular associations and effective statistical laws from tissue measurements, with careful separation of spatial observations from directly observed temporal dynamics.</p><p class="methods">Xenium · CosMx · Visium / Visium HD · stochastic graph operators · inverse problems</p><p class="status">Sole-author manuscript in preparation.</p></div></article>
+<article class="research-item" id="physiology"><div class="index">03 / Integration</div><div><h3>Neural architecture, spatial genomics and organ physiology</h3><p class="question">How does local genomic state condition a tissue’s response to neural input?</p><p>I acquired light-sheet fluorescence microscopy volumes of multiple cleared human kidney specimens and developed anatomical network analyses for our published three-dimensional kidney mapping study. My brain and kidney research uses directed lagged activity graphs, glomerulus–nerve contact graphs, and spatial null models to investigate heterogeneous physiological access. My current mechanistic modeling investigates the coupling of distinct neural and vascular networks to nephron physiology, with the aim of understanding distributed sensing, feedback, and homeostasis under perturbations. The numerical work remains in development.</p><p><strong>Future direction.</strong> Integrate neural access maps with spatial molecular and regulatory state to test whether adrenergic receptor expression, epithelial transport programs and vascular organization predict responses to neural and physiological perturbations. Pair live measurements in suitable preparations with endpoint molecular profiles; distinguish anatomical contacts from causal control. Brain recordings provide a complementary system for linking transcriptional identity to activity and collective dynamics. See <a href="https://doi.org/10.1016/j.celrep.2024.114860">N’Guetta et al., Cell Reports (2024)</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Bugeon+2022+transcriptomic+cell+types+Nature">Bugeon et al., Nature (2022)</a>.</p><p class="methods">Spatial connectomics · inverse statistical mechanics · optimal transport · physiological modeling</p><p class="links"><a href="https://doi.org/10.1038/s41467-025-60435-8">Nature Communications paper ↗</a> <a href="https://doi.org/10.13016/dspace/0k65-xbl6">Doctoral dissertation ↗</a></p></div></article>
+<article class="research-item" id="avalanche"><div class="index">04 / Foundations</div><div><h3>Geometry and stochastic dynamics of neural information</h3><p class="question">How can causal population activity be represented mathematically?</p><p>My work on neural population activity combines whole-brain calcium imaging with stochastic and geometric descriptions of causal avalanches. I study how càdlàg network processes generate directed event graphs, random spacetime objects, and multiscale descriptions of collective activity. These ideas complement the broader program of extracting interpretable mathematical structure from complex biological observations.</p><p class="methods">Stochastic processes · random measures · information geometry · geometric measure theory</p></div></article><article class="research-item" id="inverse"><div class="index">05 / Foundations</div><div><h3>Mathematical foundations of nonequilibrium inference</h3><p class="question">How can biological observations constrain network dynamics?</p><p>My doctoral work developed mathematical methods for inference in asymmetric networks and optimal driving between nonequilibrium steady states of unequal dimension. These tools connect statistical mechanics, stochastic processes, and optimal transport to biological inverse problems. My ongoing inverse kinetic Ising research investigates identifiability and irreversible currents from incomplete observations. A central research objective is to quantify probability currents, time-reversal asymmetry and response across spatial and state-space scales. This requires explicit stochastic models and appropriate temporal or kinetic evidence: directional ligand–receptor scores and static molecular snapshots alone do not determine physical probability currents. Coarse-graining can conceal circulating currents and introduce memory, motivating uncertainty-aware estimates and bounds.</p><p class="methods">Inverse problems · stochastic networks · nonequilibrium statistical mechanics · optimal transport</p><p class="links"><a href="https://doi.org/10.13016/dspace/0k65-xbl6">Doctoral dissertation ↗</a></p></div></article>
+<aside class="direction"><p class="kicker">Long-term vision</p><p>A predictive mathematical biology of genomic information, grounded in statistical physics: connect genomic regulation to tissue architecture, irreversible dynamics and collective physiological response.</p></aside></section>
+<section class="section" id="publications"><header class="section-heading"><p class="kicker">Publications</p><div><h2>Selected and recent work</h2><p class="lede">Peer-reviewed papers, public preprints, and current research manuscripts. Publication status is indicated for each entry.</p></div></header>
+<div class="pub-list"><h3 class="publication-group">Published papers and public preprints</h3><article class="pub" id="paper-kidney"><span>2025</span><div><h3><a href="https://doi.org/10.1038/s41467-025-60435-8">Three-dimensional multiscalar neurovascular nephron connectivity map of the human kidney across the lifespan</a></h3><p>McLaughlin, L., Zhang, B., <strong>Sharma, S.</strong>, et al.</p><p class="status"><em>Nature Communications</em> 16, 5161 · Peer-reviewed · <a href="https://doi.org/10.1038/s41467-025-60435-8">DOI ↗</a> · <a href="https://www.nature.com/articles/s41467-025-60435-8.pdf">PDF ↗</a><span id="pdf-slot-kidney"></span></p></div></article><article class="pub" id="paper-nettracer3d"><span>2026</span><div><h3><a href="https://doi.org/10.64898/2026.03.25.714104">NetTracer3D enables user-friendly analysis of diverse microscopic and medical 3D datasets</a></h3><p>McLaughlin, L., Curic, M., <strong>Sharma, S.</strong>, et al.</p><p class="status">bioRxiv preprint · <a href="https://doi.org/10.64898/2026.03.25.714104">DOI ↗</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13042154/">Full text ↗</a><span id="pdf-slot-nettracer3d"></span></p></div></article><article class="pub" id="paper-collatz"><span>2026</span><div><h3><a href="https://arxiv.org/abs/2612.19161">A denominator-weighted thermodynamic formalism for the Collatz map</a></h3><p><strong>Siddharth Sharma</strong></p><p class="status">arXiv preprint · <a href="https://arxiv.org/abs/2612.19161">arXiv:2612.19161 ↗</a> · <a href="https://arxiv.org/pdf/2612.19161">PDF ↗</a> · <a href="https://github.com/umdsid/collatz-paper1-lean">Lean 4 companion ↗</a></p></div></article><article class="pub" id="paper-jcp"><span>2012</span><div><h3><a href="https://doi.org/10.1063/1.3700226">Effect of charge asymmetry and charge screening on structure of superlattices formed by oppositely charged colloidal particles</a></h3><p>Ganeshprasad Pavaskar, <strong>Siddharth Sharma</strong>, and Sudeep N. Punnathanam</p><p class="status"><em>Journal of Chemical Physics</em> 136, 134506 · Peer-reviewed · <a href="https://doi.org/10.1063/1.3700226">DOI ↗</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/22482571/">Article record ↗</a><span id="pdf-slot-jcp"></span></p></div></article><h3 class="publication-group">Current manuscripts</h3><article class="pub" id="paper-sutra"><span>2026</span><div><h3>SUTRA reconstructs multiscale relational tissue organization from spatial transcriptomics</h3><p><strong>Siddharth Sharma</strong> and Sanjay Jain</p><p class="status">Completed manuscript · <a href="https://github.com/umdsid/SUTRA">Public code and figures ↗</a><span id="pdf-slot-sutra"></span></p></div></article><article class="pub" id="paper-hnscc"><span>2026</span><div><h3>A stochastic field theory and inverse problem for tumor–stroma organization from spatial transcriptomics in head and neck squamous cell carcinoma</h3><p><strong>Siddharth Sharma</strong></p><p class="status">Sole-author manuscript in preparation · Provisional title<span id="pdf-slot-hnscc"></span></p></div></article><article class="pub" id="paper-avalanche"><span>2026</span><div><h3>Avalanche geometry for càdlàg network processes I: Foundations for neural population activity</h3><p><strong>Siddharth Sharma</strong> and Doron Levy</p><p class="status">Manuscript in preparation · Theory, formal verification and numerical figures in development<span id="pdf-slot-avalanche"></span></p></div></article><article class="pub" id="paper-innervation"><span>2026</span><div><h3>Is innervation heavy-tailed? A network perspective on scalable brain and kidney physiology</h3><p><strong>Siddharth Sharma</strong> and Sanjay Jain</p><p class="status">Manuscript in preparation · Comparative network analysis and renal regulation modeling<span id="pdf-slot-innervation"></span></p></div></article></div></section>
+<section class="section" id="education"><header class="section-heading"><p class="kicker">Education</p><div><h2>Training across mathematics, biophysics, and engineering</h2></div></header>
+<div class="timeline"><article><span>2023</span><div><h3>Ph.D., Biophysics</h3><p class="institution">University of Maryland, College Park · Home Department: Mathematics</p><p>Dissertation: <em>Inference and Control in Networks Far From Equilibrium</em>. Advisor: Doron Levy.</p></div></article><article><span>2011</span><div><h3>M.Sc. (Engg.), Chemical Engineering</h3><p class="institution">Indian Institute of Science, Bengaluru</p><p>Thesis: <em>Phase behavior of binary nanoparticle superlattices with charge asymmetry</em>. Advisor: Sudeep Punnathanam.</p></div></article><article><span>2008</span><div><h3>B.Tech., Chemical Engineering</h3><p class="institution">Guru Gobind Singh Indraprastha University, Delhi</p><p>Best Undergraduate Thesis Award; PDE-based modeling of surface diffusion.</p></div></article></div>
+<header class="subhead" id="experience"><h2>Academic experience</h2></header><div class="timeline"><article><span>2023–2026</span><div><h3>Postdoctoral Research Associate · Systems Biology</h3><p class="institution">Washington University School of Medicine · Division of Nephrology · Laboratory of Professor Sanjay Jain</p><p>Hands-on light-sheet microscopy of multiple human kidney specimens, volumetric segmentation and anatomical graph construction, spatial transcriptomics, and physiological modeling.</p></div></article><article><span>2022–2023</span><div><h3>Postdoctoral Research Associate · Computational Neuroscience</h3><p class="institution">Washington University School of Medicine · Developmental Biology</p><p>Whole-brain zebrafish calcium imaging analysis, directed lagged network inference, sleep-related population dynamics, and causal avalanche analysis.</p></div></article><article><span>2014–2022</span><div><h3>Instructor and Graduate Teaching Assistant</h3><p class="institution">University of Maryland · Mathematics and Information Studies</p><p>Differential equations, probability, statistics, scientific computing, and programming. Tutor, Gene Golub SIAM Summer School on Mathematics of Deep Learning (2021).</p></div></article></div><p class="links"><a href="CV_2026.pdf">Complete curriculum vitae ↗</a></p></section>
+<section class="section" id="software"><header class="section-heading"><p class="kicker">Software</p><div><h2>Reproducible computational research</h2><p class="lede">Research software that retains explicit provenance and connects numerical calculations to mathematical and biological interpretation.</p></div></header><div class="software-grid"><article><h3><a href="https://github.com/umdsid/SUTRA">SUTRA ↗</a></h3><p>Spatial transcriptomic hierarchy reconstruction, multiscale tissue comparison, publication figures, and supplementary movie sources.</p><p class="methods">Python · spatial genomics · graph algorithms · optimal transport</p></article><article><h3>Stochastic tissue operators</h3><p>Research code for molecularly conditioned stochastic graph operators, spatial covariance prediction, and patient-held-out inverse modeling. In development.</p><p class="methods">Python · sparse linear algebra · stochastic modeling · machine learning</p></article><article><h3><a href="https://nettracer3d-documentation.readthedocs.io/en/latest/">NetTracer3D ↗</a></h3><p>Collaborative computational analysis of volumetric biological images and spatial networks.</p><p class="methods">3D imaging · network analysis · spatial statistics</p></article><article><h3><a href="https://github.com/umdsid">Mathematical research software ↗</a></h3><p>Stochastic dynamics, inverse problems, mathematical biology, and formal verification.</p><p class="methods">Python · numerical analysis · Lean 4</p></article></div></section>
+<section class="section" id="interests"><header class="section-heading"><p class="kicker">Beyond biology</p><div><h2>Statistical mechanics and number theory</h2><p class="lede">An independent mathematical interest pursued in my spare time.</p></div></header><div class="offset"><p>I enjoy exploring the application of statistical mechanics to problems in number theory and arithmetic dynamics. My recent independent arXiv preprint, <em><a href="https://arxiv.org/abs/2612.19161">A denominator-weighted thermodynamic formalism for the Collatz map</a></em>, develops this perspective through a denominator-weighted ensemble of admissible Collatz valuation histories, an analytical pressure, and an arithmetic phase transition in that ensemble. The accompanying <a href="https://github.com/umdsid/collatz-paper1-lean">public Lean 4 appendix and computational companion</a> documents the scope of the formal results. This is a recreational mathematical pursuit alongside my principal work in biology and genomics.</p></div></section>
+<section class="section" id="contact"><header class="section-heading"><p class="kicker">Contact</p><div><h2>Research and correspondence</h2><p class="lede">St. Louis, Missouri, USA</p></div></header><div class="offset contact"><a href="mailto:siddharths@wustl.edu">siddharths@wustl.edu</a><a href="https://github.com/umdsid">GitHub ↗</a><a href="CV_2026.pdf">Curriculum vitae ↗</a></div></section>
+<footer><span>Siddharth Sharma · Mathematical Biology &amp; Computational Genomics</span><a href="#top">Back to top ↑</a></footer></main></body></html>
