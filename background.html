@@ -34,11 +34,177 @@
 #software .repo-group{margin:28px 0 12px 210px;font-size:1.15rem;font-weight:400}#software .repo-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-left:210px}#software .repo-card{display:flex;flex-direction:column;gap:10px;min-width:0;padding:22px;border:1px solid var(--rule);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none}#software a.repo-card:hover,#software a.repo-card:focus-visible{background:#f5f8f8;border-color:var(--accent)}#software .repo-icon{width:68px;height:68px;display:block}#software .repo-card h3{font-size:1.35rem;font-weight:400;line-height:1.25;margin:0}#software .repo-card p{font-size:.96rem;line-height:1.55;margin:0}#software .repo-meta,#software .repo-open{font:.77rem/1.5 system-ui,sans-serif;color:var(--muted)}#software .repo-open{color:var(--accent);margin-top:auto;padding-top:8px}#software .repo-pending{background:#fafbfa}#software .collab-note{margin-left:210px;border-top:1px solid var(--rule);padding-top:14px}#software .collab-note h3{font-size:1.1rem;font-weight:500;margin:0}#software .collab-note p{margin:8px 0}
 @media(max-width:760px){.home-directions,.home-contact{padding-left:20px;padding-right:20px}.home-links{grid-template-columns:1fr}#software .repo-group,#software .repo-gallery,#software .collab-note{margin-left:0}}@media(max-width:520px){#software .repo-gallery{grid-template-columns:1fr}}
 </style>
+<style id="academic-editorial-layout">
+body{font-family:"Palatino Linotype",Palatino,"Book Antiqua", "URW Palladio L",serif;max-width:1160px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:minmax(0,1fr) 185px;column-gap:42px;align-items:start;line-height:1.65}
+body>.topbar{display:contents}body>.topbar>.brand{grid-column:1/-1;grid-row:1;display:block;font-size:1.85rem;font-weight:400;letter-spacing:-.025em;padding:24px 0 16px;border-bottom:1px solid var(--rule);margin-bottom:24px}
+body>.topbar>nav{grid-column:2;grid-row:2;display:flex;flex-direction:column;gap:0;align-items:stretch;border-left:1px solid var(--rule);padding:0 0 0 20px;font: .91rem/1.5 system-ui,sans-serif;position:sticky;top:24px}
+body>.topbar>nav a{padding:9px 0;white-space:normal}body>.topbar>nav a[aria-current="page"]{border-bottom:0;color:var(--accent);font-weight:600}
+body>main{grid-column:1;grid-row:2;width:100%;min-width:0;max-width:none;margin:0}.epigraph{padding:6px 12px 22px}.hero.home-hero{padding:24px 28px;border:1px solid var(--rule);background:#fff;max-width:none}.home-hero .academic-intro{max-width:none;font-size:1.08rem;line-height:1.72;text-align:justify;hyphens:auto;overflow-wrap:break-word}.academic-intro p{margin:0 0 1em}.academic-intro p:last-child{margin-bottom:0}.academic-intro .identity{font-style:italic;color:var(--accent)}.home-hero .academic-profile-links{max-width:none;justify-content:flex-start;gap:10px 20px;margin-top:22px;padding-top:15px}.home-contact{padding:20px 0;margin-top:20px}.section,.research-map{padding:24px 0 36px}.section-heading,.research-item,.pub,.timeline article{grid-template-columns:115px minmax(0,1fr);gap:20px}.offset,.subhead,.direction,.software-grid,#software .repo-gallery,#software .repo-group,#software .collab-note{margin-left:135px}footer{padding:20px 0}
+@media(max-width:760px){body{padding:0 16px;grid-template-columns:minmax(0,1fr) 112px;column-gap:14px}body>.topbar>.brand{font-size:1.5rem;padding:16px 0 10px;margin-bottom:16px}body>.topbar>nav{padding-left:10px;font-size:.76rem;position:static}body>.topbar>nav a{padding:8px 0}.hero.home-hero{padding:16px}.home-hero .academic-intro{font-size:1rem;text-align:left}.section-heading,.research-item,.pub,.timeline article{grid-template-columns:1fr;gap:8px}.offset,.subhead,.direction,.software-grid,#software .repo-gallery,#software .repo-group,#software .collab-note{margin-left:0}#software .repo-gallery,.map-grid{grid-template-columns:1fr}.epigraph{padding:4px 0 16px}.epigraph .translation br{display:none}}
+@media(max-width:480px){body{grid-template-columns:minmax(0,1fr) 88px;column-gap:10px;padding:0 10px}.hero.home-hero{padding:12px}.home-hero .academic-intro{font-size:.96rem}.academic-profile-links{font-size:.8rem}.home-contact{overflow-wrap:anywhere}.sanskrit{font-size:.85rem}}
+@media print{body{display:block;padding:0}body>.topbar>nav{display:none}body>.topbar>.brand{margin-bottom:10px}.hero.home-hero{border:0;padding:0}}
+</style>
+
+<style id="academic-editorial-final">
+body {
+    font-family: Palatino, "Palatino Linotype",
+                 "Book Antiqua", serif;
+    color: #222a30;
+    font-size: 16px;
+}
+body > .topbar, body > main {
+    max-width: 1050px;
+    width: calc(100% - 48px);
+    margin: auto;
+}
+body > .topbar {
+    display: block;
+    padding: 25px 0 18px;
+    border-bottom: 1px solid #d9dfe0;
+}
+.topbar .brand {
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -.025em;
+}
+body > main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 165px;
+    column-gap: 45px;
+    align-items: start;
+}
+.editorial-content {
+    min-width: 0;
+}
+.editorial-menu {
+    padding: 30px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font: 500 .87rem/1.5 system-ui, sans-serif;
+}
+.editorial-menu a {
+    color: #43525a;
+    text-decoration: none;
+}
+.editorial-menu a[aria-current="page"] {
+    font-weight: 700;
+    color: #172c37;
+}
+.editorial-menu a:hover {
+    text-decoration: underline;
+}
+.editorial-content .epigraph {
+    padding: 26px 0;
+}
+.editorial-content .home-hero {
+    padding: 22px 0 32px;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+}
+.home-hero .academic-intro {
+    max-width: none;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.8;
+    text-align: justify;
+    hyphens: auto;
+    border: 0;
+    padding: 0;
+    background: transparent;
+}
+.home-hero .academic-intro p {
+    margin: 0;
+    overflow-wrap: normal;
+}
+.home-hero .academic-intro a {
+    text-decoration-color: #a0afb4;
+}
+.home-hero .academic-profile-links {
+    display: flex;
+    align-items: center;
+    gap: 21px;
+    border: 0;
+    padding: 0;
+    margin: 25px 0 0;
+}
+.academic-profile-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #344d59;
+    width: 27px;
+    height: 30px;
+    text-decoration: none;
+}
+.academic-profile-links a:hover {
+    color: #111;
+}
+.academic-profile-links svg {
+    width: 23px;
+    height: 23px;
+}
+.editorial-content > .section,
+.editorial-content > .research-map {
+    padding: 28px 0;
+    border-top: 0;
+}
+.editorial-content .section-heading,
+.editorial-content .research-item,
+.editorial-content .pub,
+.editorial-content .timeline article {
+    grid-template-columns: 115px minmax(0, 1fr);
+    gap: 20px;
+}
+.editorial-content .offset,
+.editorial-content .direction,
+.editorial-content .subhead,
+.editorial-content .software-grid,
+.editorial-content #software .repo-gallery,
+.editorial-content #software .repo-group,
+.editorial-content #software .collab-note {
+    margin-left: 0;
+}
+.editorial-content footer {
+    padding: 18px 0;
+}
+@media (max-width: 700px) {
+    body > .topbar, body > main {
+        width: calc(100% - 36px);
+    }
+    body > main {
+        grid-template-columns: minmax(0, 1fr) 100px;
+        column-gap: 18px;
+    }
+    .editorial-menu {
+        font-size: .75rem;
+        gap: 12px;
+    }
+    .home-hero .academic-intro {
+        text-align: left;
+        font-size: .95rem;
+    }
+    .editorial-content .section-heading,
+    .editorial-content .research-item,
+    .editorial-content .pub,
+    .editorial-content .timeline article {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+    .editorial-content .map-grid,
+    .editorial-content #software .repo-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
 </head>
-<body><header class="topbar" id="top"><a class="brand" href="index.html">Siddharth Sharma</a><nav aria-label="Primary navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="software.html">Software</a><a href="background.html" aria-current="page">Background</a><a href="mathematics.html">Mathematics</a><a href="CV_2026.pdf">CV ↗</a></nav></header>
-<main>
+<body><header class="topbar" id="top"><a class="brand" href="index.html">Siddharth Sharma</a></header>
+<main><div class="editorial-content">
 <section class="section" id="education"><header class="section-heading"><p class="kicker">Education</p><div><h2>Training across mathematics, biophysics, and engineering</h2></div></header>
 <div class="timeline"><article><span>2023</span><div><h3>Ph.D., Biophysics</h3><p class="institution">University of Maryland, College Park · Home Department: Mathematics</p><p>Dissertation: <em>Inference and Control in Networks Far From Equilibrium</em>. Advisor: Doron Levy.</p></div></article><article><span>2011</span><div><h3>M.Sc. (Engg.), Chemical Engineering</h3><p class="institution">Indian Institute of Science, Bengaluru</p><p>Thesis: <em>Phase behavior of binary nanoparticle superlattices with charge asymmetry</em>. Advisor: Sudeep Punnathanam.</p></div></article><article><span>2008</span><div><h3>B.Tech., Chemical Engineering</h3><p class="institution">Guru Gobind Singh Indraprastha University, Delhi</p><p>Best Undergraduate Thesis Award; PDE-based modeling of surface diffusion.</p></div></article></div>
 <header class="subhead" id="experience"><h2>Academic experience</h2></header><div class="timeline"><article><span>2023–2026</span><div><h3>Postdoctoral Research Associate · Systems Biology</h3><p class="institution">Washington University School of Medicine · Division of Nephrology · Laboratory of Professor Sanjay Jain</p><p>Hands-on light-sheet microscopy of multiple human kidney specimens, volumetric segmentation and anatomical graph construction, spatial transcriptomics, and physiological modeling.</p></div></article><article><span>2022–2023</span><div><h3>Postdoctoral Research Associate · Computational Neuroscience</h3><p class="institution">Washington University School of Medicine · Developmental Biology</p><p>Whole-brain zebrafish calcium imaging analysis, directed lagged network inference, sleep-related population dynamics, and causal avalanche analysis.</p></div></article><article><span>2014–2022</span><div><h3>Instructor and Graduate Teaching Assistant</h3><p class="institution">University of Maryland · Mathematics and Information Studies</p><p>Differential equations, probability, statistics, scientific computing, and programming. Tutor, Gene Golub SIAM Summer School on Mathematics of Deep Learning (2021).</p></div></article></div><p class="links"><a href="CV_2026.pdf">Complete curriculum vitae ↗</a></p></section>
 <footer><span>Siddharth Sharma · Mathematical Biology &amp; Computational Genomics</span><a href="#top">Back to top ↑</a></footer>
-</main></body></html>
+</div><nav class="editorial-menu" aria-label="Primary navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="software.html">Software</a><a href="background.html" aria-current="page">Background</a><a href="mathematics.html">Beyond Biophysics</a><a href="CV_2026.pdf">CV ↗</a></nav></main></body></html>
