@@ -200,8 +200,97 @@ body > main {
 }
 </style>
 
+
+<style id="academic-typography-v3">
+
+body {
+    color: #171717;
+    font-weight: 500;
+}
+
+.topbar .brand {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #171717;
+    font-size: 1.85rem;
+    font-weight: 800;
+    line-height: 1.25;
+    text-decoration: none;
+}
+
+.brand .hindi-name {
+    display: block;
+    font-family: "Kohinoor Devanagari",
+                 "Noto Sans Devanagari",
+                 "Devanagari Sangam MN", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    margin-top: 5px;
+}
+
+body nav.editorial-menu {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    flex-wrap: nowrap !important;
+    gap: 15px;
+}
+
+body nav.editorial-menu > a {
+    display: block !important;
+    width: 100%;
+    color: #222222;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: normal;
+}
+
+.home-hero .academic-intro,
+.home-hero .academic-intro p {
+    color: #171717;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: justify;
+    border: none;
+}
+
+.home-hero .academic-intro .identity {
+    color: inherit;
+    font-weight: inherit;
+    font-style: normal;
+    font-size: inherit;
+}
+
+.home-hero .academic-intro a {
+    color: inherit;
+    font-weight: inherit;
+    text-decoration-color: #929292;
+}
+
+@media (max-width: 700px) {
+    .home-hero .academic-intro,
+    .home-hero .academic-intro p {
+        text-align: left;
+        font-size: .95rem;
+    }
+
+    .topbar .brand {
+        font-size: 1.6rem;
+    }
+
+    .brand .hindi-name {
+        font-size: 1.2rem;
+    }
+}
+
+</style>
+
 </head>
-<body><header class="topbar" id="top"><a class="brand" href="index.html">Siddharth Sharma</a></header>
+<body><header class="topbar" id="top"><a class="brand" href="index.html">Siddharth Sharma<span class="hindi-name" lang="hi">सिद्धार्थ शर्मा</span></a></header>
 <main><div class="editorial-content">
 <section class="section" id="interests"><header class="section-heading"><p class="kicker">Beyond biophysics</p><div><h2>Statistical mechanics and number theory</h2><p class="lede">Research beyond the life sciences, applying statistical mechanics and mathematical methods to arithmetic dynamics.</p></div></header><div class="offset"><p>I enjoy exploring the application of statistical mechanics to problems in number theory and arithmetic dynamics. My recent arXiv preprint, <em><a href="https://arxiv.org/abs/2612.19161">A denominator-weighted thermodynamic formalism for the Collatz map</a></em>, develops this perspective through a denominator-weighted ensemble of admissible Collatz valuation histories, an analytical pressure, and an arithmetic phase transition in that ensemble. The accompanying <a href="https://github.com/umdsid/collatz-paper1-lean">public Lean 4 appendix and computational companion</a> documents the scope of the formal results. This work extends my interest in statistical mechanics to problems in arithmetic dynamics.</p></div></section>
 <footer><span>Siddharth Sharma · Mathematical Biology &amp; Computational Genomics</span><a href="#top">Back to top ↑</a></footer>

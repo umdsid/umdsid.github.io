@@ -200,8 +200,97 @@ body > main {
 }
 </style>
 
+
+<style id="academic-typography-v3">
+
+body {
+    color: #171717;
+    font-weight: 500;
+}
+
+.topbar .brand {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #171717;
+    font-size: 1.85rem;
+    font-weight: 800;
+    line-height: 1.25;
+    text-decoration: none;
+}
+
+.brand .hindi-name {
+    display: block;
+    font-family: "Kohinoor Devanagari",
+                 "Noto Sans Devanagari",
+                 "Devanagari Sangam MN", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    margin-top: 5px;
+}
+
+body nav.editorial-menu {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    flex-wrap: nowrap !important;
+    gap: 15px;
+}
+
+body nav.editorial-menu > a {
+    display: block !important;
+    width: 100%;
+    color: #222222;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: normal;
+}
+
+.home-hero .academic-intro,
+.home-hero .academic-intro p {
+    color: #171717;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: justify;
+    border: none;
+}
+
+.home-hero .academic-intro .identity {
+    color: inherit;
+    font-weight: inherit;
+    font-style: normal;
+    font-size: inherit;
+}
+
+.home-hero .academic-intro a {
+    color: inherit;
+    font-weight: inherit;
+    text-decoration-color: #929292;
+}
+
+@media (max-width: 700px) {
+    .home-hero .academic-intro,
+    .home-hero .academic-intro p {
+        text-align: left;
+        font-size: .95rem;
+    }
+
+    .topbar .brand {
+        font-size: 1.6rem;
+    }
+
+    .brand .hindi-name {
+        font-size: 1.2rem;
+    }
+}
+
+</style>
+
 </head>
-<body><header class="topbar" id="top"><a class="brand" href="index.html">Siddharth Sharma</a></header>
+<body><header class="topbar" id="top"><a class="brand" href="index.html">Siddharth Sharma<span class="hindi-name" lang="hi">सिद्धार्थ शर्मा</span></a></header>
 <main><div class="editorial-content">
 <section class="section" id="education"><header class="section-heading"><p class="kicker">Education</p><div><h2>Training across mathematics, biophysics, and engineering</h2></div></header>
 <div class="timeline"><article><span>2023</span><div><h3>Ph.D., Biophysics</h3><p class="institution">University of Maryland, College Park · Home Department: Mathematics</p><p>Dissertation: <em>Inference and Control in Networks Far From Equilibrium</em>. Advisor: Doron Levy.</p></div></article><article><span>2011</span><div><h3>M.Sc. (Engg.), Chemical Engineering</h3><p class="institution">Indian Institute of Science, Bengaluru</p><p>Thesis: <em>Phase behavior of binary nanoparticle superlattices with charge asymmetry</em>. Advisor: Sudeep Punnathanam.</p></div></article><article><span>2008</span><div><h3>B.Tech., Chemical Engineering</h3><p class="institution">Guru Gobind Singh Indraprastha University, Delhi</p><p>Best Undergraduate Thesis Award; PDE-based modeling of surface diffusion.</p></div></article></div>
