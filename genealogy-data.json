@@ -1,0 +1,326 @@
+{
+  "advisors": {
+    "Siddharth Sharma": [
+      "Doron Levy"
+    ],
+    "Doron Levy": [
+      "Eitan Tadmor"
+    ],
+    "Eitan Tadmor": [
+      "Saul Abarbanel"
+    ],
+    "Saul Abarbanel": [
+      "Leon Trilling"
+    ],
+    "Leon Trilling": [
+      "Paco Axel Lagerstrom"
+    ],
+    "Paco Axel Lagerstrom": [
+      "Salomon Bochner"
+    ],
+    "Salomon Bochner": [
+      "Erhard Schmidt"
+    ],
+    "Erhard Schmidt": [
+      "David Hilbert"
+    ],
+    "David Hilbert": [
+      "Ferdinand von Lindemann"
+    ],
+    "Ferdinand von Lindemann": [
+      "Felix Klein"
+    ],
+    "Felix Klein": [
+      "Rudolf Lipschitz",
+      "Julius Plücker"
+    ],
+    "Rudolf Lipschitz": [
+      "Martin Ohm",
+      "Gustav Peter Lejeune Dirichlet"
+    ],
+    "Martin Ohm": [
+      "Karl Christian von Langsdorf"
+    ],
+    "Karl Christian von Langsdorf": [
+      "Abraham Gotthelf Kästner"
+    ],
+    "Abraham Gotthelf Kästner": [
+      "Christian August Hausen"
+    ],
+    "Christian August Hausen": [
+      "Johann Andreas Planer",
+      "Johann Christoph Wichmannshausen"
+    ],
+    "Johann Andreas Planer": [
+      "Rudolf Jakob Camerarius",
+      "Johann Fuchs"
+    ],
+    "Rudolf Jakob Camerarius": [
+      "Elias Rudolph Camerarius Sr.",
+      "Georg Balthasar Metzger"
+    ],
+    "Elias Rudolph Camerarius Sr.": [
+      "Georg Balthasar Metzger"
+    ],
+    "Georg Balthasar Metzger": [
+      "Johann Georg Macasius",
+      "Emanuel Stupanus"
+    ],
+    "Johann Georg Macasius": [
+      "Balthasar Widmarter"
+    ],
+    "Balthasar Widmarter": [
+      "Werner Rolfinck"
+    ],
+    "Werner Rolfinck": [
+      "Daniel Sennert",
+      "Adriaan van den Spiegel"
+    ],
+    "Daniel Sennert": [
+      "Jacob Martini",
+      "Jan Jessenius"
+    ],
+    "Jacob Martini": [
+      "Cornelius Martini"
+    ],
+    "Cornelius Martini": [
+      "Duncan Liddel"
+    ],
+    "Duncan Liddel": [
+      "Paul Wittich"
+    ],
+    "Paul Wittich": [],
+    "Julius Plücker": [
+      "Christian Ludwig Gerling"
+    ],
+    "Christian Ludwig Gerling": [
+      "Carl Friedrich Gauss"
+    ],
+    "Carl Friedrich Gauss": [
+      "Johann Friedrich Pfaff"
+    ],
+    "Johann Friedrich Pfaff": [
+      "Abraham Gotthelf Kästner",
+      "Johann Elert Bode"
+    ],
+    "Johann Elert Bode": [
+      "Johann Georg Büsch"
+    ],
+    "Johann Georg Büsch": [
+      "Christian Eberhard Weismann"
+    ],
+    "Christian Eberhard Weismann": [
+      "Michael Förtsch",
+      "Christoph Reuchlin"
+    ],
+    "Michael Förtsch": [
+      "Kilian Rudrauf"
+    ],
+    "Kilian Rudrauf": [],
+    "Christoph Reuchlin": [],
+    "Gustav Peter Lejeune Dirichlet": [
+      "Siméon Denis Poisson",
+      "Jean Baptiste Joseph Fourier"
+    ],
+    "Siméon Denis Poisson": [
+      "Pierre-Simon Laplace",
+      "Joseph Louis Lagrange"
+    ],
+    "Pierre-Simon Laplace": [
+      "Jean le Rond d’Alembert"
+    ],
+    "Jean le Rond d’Alembert": [],
+    "Jean Baptiste Joseph Fourier": [
+      "Joseph Louis Lagrange"
+    ],
+    "Joseph Louis Lagrange": [
+      "Leonhard Euler",
+      "Giovanni Battista Beccaria"
+    ],
+    "Leonhard Euler": [
+      "Johann Bernoulli"
+    ],
+    "Johann Bernoulli": [
+      "Jacob Bernoulli",
+      "Nicolas Eglinger"
+    ],
+    "Jacob Bernoulli": [
+      "Nicolas Malebranche",
+      "Peter Werenfels"
+    ],
+    "Nicolas Malebranche": [
+      "Gottfried Wilhelm Leibniz"
+    ],
+    "Gottfried Wilhelm Leibniz": [
+      "Jakob Thomasius",
+      "Erhard Weigel",
+      "Christiaan Huygens",
+      "Bartholomäus Leonhard Schwendendörffer"
+    ],
+    "Jakob Thomasius": [
+      "Friedrich Leibniz"
+    ],
+    "Friedrich Leibniz": [],
+    "Giovanni Battista Beccaria": [],
+    "Nicolas Eglinger": [
+      "Johann Caspar Bauhin",
+      "Emanuel Stupanus"
+    ],
+    "Johann Caspar Bauhin": [
+      "Emanuel Stupanus"
+    ],
+    "Emanuel Stupanus": [
+      "Sebastian Beck",
+      "Peter Ryff"
+    ],
+    "Sebastian Beck": [
+      "Johann Jakob Grynaeus"
+    ],
+    "Johann Jakob Grynaeus": [
+      "Jacob Andreae"
+    ],
+    "Jacob Andreae": [],
+    "Peter Ryff": [],
+    "Peter Werenfels": [
+      "Theodor Zwinger Jr."
+    ],
+    "Theodor Zwinger Jr.": [
+      "Bartholomäus Leonhard Schwendendörffer"
+    ],
+    "Bartholomäus Leonhard Schwendendörffer": [],
+    "Erhard Weigel": [
+      "Philipp Müller"
+    ],
+    "Philipp Müller": [
+      "Christoph Meurer"
+    ],
+    "Christoph Meurer": [],
+    "Christiaan Huygens": [
+      "Jan Jansz Stampioen Jr.",
+      "Frans van Schooten Jr."
+    ],
+    "Jan Jansz Stampioen Jr.": [],
+    "Frans van Schooten Jr.": [
+      "Jacobus Golius",
+      "Marin Mersenne"
+    ],
+    "Jacobus Golius": [
+      "Thomas Erpenius"
+    ],
+    "Thomas Erpenius": [
+      "Joseph Justus Scaliger"
+    ],
+    "Joseph Justus Scaliger": [
+      "Adrien Turnèbe"
+    ],
+    "Adrien Turnèbe": [
+      "Jacques Toussain"
+    ],
+    "Jacques Toussain": [
+      "Guillaume Budé"
+    ],
+    "Guillaume Budé": [
+      "Georgius Hermonymus"
+    ],
+    "Georgius Hermonymus": [],
+    "Marin Mersenne": [],
+    "Johann Christoph Wichmannshausen": [
+      "Otto Mencke"
+    ],
+    "Otto Mencke": [
+      "Jakob Thomasius"
+    ],
+    "Johann Fuchs": [
+      "Michael Walther Jr."
+    ],
+    "Michael Walther Jr.": [
+      "Johann Andreas Quenstedt"
+    ],
+    "Johann Andreas Quenstedt": [
+      "Georg Calixt",
+      "Christoph Notnagel"
+    ],
+    "Georg Calixt": [
+      "Johannes Caselius"
+    ],
+    "Johannes Caselius": [
+      "Philipp Melanchthon"
+    ],
+    "Philipp Melanchthon": [
+      "Johannes Stöffler"
+    ],
+    "Johannes Stöffler": [],
+    "Christoph Notnagel": [
+      "Ambrosius Rhodius"
+    ],
+    "Ambrosius Rhodius": [
+      "Melchior Jöstel"
+    ],
+    "Melchior Jöstel": [
+      "Andreas Schato"
+    ],
+    "Andreas Schato": [
+      "Sebastian Theodoricus Dietrich"
+    ],
+    "Sebastian Theodoricus Dietrich": [
+      "Georg Joachim Rheticus"
+    ],
+    "Georg Joachim Rheticus": [
+      "Nicolaus Copernicus"
+    ],
+    "Nicolaus Copernicus": [
+      "Domenico Maria Novara da Ferrara",
+      "Leonard Vitreatoris von Dobschütz"
+    ],
+    "Domenico Maria Novara da Ferrara": [
+      "Johannes Regiomontanus",
+      "Luca Pacioli"
+    ],
+    "Johannes Regiomontanus": [
+      "Georg von Peuerbach",
+      "Basilios Bessarion"
+    ],
+    "Georg von Peuerbach": [
+      "Johannes von Gmunden"
+    ],
+    "Johannes von Gmunden": [
+      "Heinrich von Langenstein"
+    ],
+    "Heinrich von Langenstein": [],
+    "Leonard Vitreatoris von Dobschütz": [],
+    "Luca Pacioli": [],
+    "Basilios Bessarion": [
+      "Georgios Plethon Gemistos"
+    ],
+    "Georgios Plethon Gemistos": [
+      "Demetrios Kydones",
+      "Elissaeus Judaeus"
+    ],
+    "Demetrios Kydones": [
+      "Nilos Kabasilas"
+    ],
+    "Nilos Kabasilas": [],
+    "Elissaeus Judaeus": [],
+    "Adriaan van den Spiegel": [
+      "Girolamo Fabrici d’Acquapendente"
+    ],
+    "Girolamo Fabrici d’Acquapendente": [],
+    "Jan Jessenius": [
+      "Moritz Valentin Steinmetz"
+    ],
+    "Moritz Valentin Steinmetz": []
+  },
+  "metadata": {
+    "Siddharth Sharma": "University of Maryland · 2023",
+    "Doron Levy": "Tel Aviv University · 1997",
+    "Eitan Tadmor": "Tel Aviv University · 1978",
+    "Saul Abarbanel": "MIT · 1959",
+    "Leon Trilling": "Caltech · 1948",
+    "Paco Axel Lagerstrom": "Princeton · 1942",
+    "Salomon Bochner": "Berlin · 1921",
+    "Erhard Schmidt": "Göttingen · 1905",
+    "David Hilbert": "Königsberg · 1885",
+    "Ferdinand von Lindemann": "Erlangen · 1873",
+    "Felix Klein": "Bonn · 1868"
+  }
+}

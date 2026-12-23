@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<!-- academic-multipage-v1 -->
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Siddharth Sharma — mathematical biology and the statistical physics of biological information: spatial genomics, neural architecture, stochastic inference and physiological function." name="description"/>
+<meta content="Siddharth Sharma" name="author"/>
+<title>Mathematical Genealogy | Siddharth Sharma</title>
+<link href="styles.css" rel="stylesheet"/>
+<style id="repo-gallery-styles">
+/* Public research repositories created in 2026. */
+#software .repo-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-left:210px}
+#software .repo-card{display:flex;flex-direction:column;gap:10px;min-width:0;padding:22px;border:1px solid var(--rule,#d9e0e1);border-radius:8px;background:#fff;color:var(--ink,#182832);text-decoration:none;transition:background .15s,border-color .15s}
+#software .repo-card:hover,#software .repo-card:focus-visible{background:#f5f8f8;border-color:var(--accent,#24566a)}
+#software .repo-card:focus-visible,#software .repo-source:focus-visible{outline:2px solid var(--accent,#24566a);outline-offset:4px}
+#software .repo-icon{width:76px;height:76px;display:block;flex-shrink:0}
+#software .repo-card h3{font-size:1.35rem;font-weight:400;line-height:1.25;margin:0}
+#software .repo-card p{font-size:.96rem;line-height:1.55;margin:0}
+#software .repo-meta,#software .repo-open{font:.77rem/1.5 system-ui,sans-serif;color:var(--muted,#5d6669)}
+#software .repo-open{color:var(--accent,#24566a);margin-top:auto;padding-top:8px}
+#software .repo-source{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:14px 18px;border:1px solid var(--rule,#d9e0e1);border-radius:7px;text-decoration:none;color:var(--ink,#182832)}
+#software .repo-source:hover{border-color:var(--accent,#24566a);background:#f5f8f8}
+#software .repo-source .repo-icon{width:40px;height:40px}
+#software .repo-source small{display:block;font:.77rem/1.5 system-ui,sans-serif;color:var(--muted,#5d6669)}
+@media(max-width:760px){#software .repo-gallery{margin-left:0}}
+@media(max-width:520px){#software .repo-gallery{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#software .repo-card{transition:none}}
+</style>
+<style id="multipage-styles">
+.topbar nav a[aria-current="page"]{color:var(--ink);font-weight:600;border-bottom:1px solid var(--accent)}
+.home-hero{padding-bottom:34px}.home-hero .hero-body{font-size:1.12rem}.home-hero .hero-lede{margin-bottom:19px}
+.home-directions{border-top:1px solid var(--rule);padding:28px 32px 38px}.home-directions h2{font-size:1.55rem;font-weight:400;margin:0 0 16px}.home-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.home-links a{display:block;padding:18px 16px;border:1px solid var(--rule);text-decoration:none;color:var(--ink);background:#fafbfa}.home-links a:hover,.home-links a:focus-visible{background:var(--soft);border-color:var(--accent)}.home-links strong{display:block;font-size:1.05rem;line-height:1.35;font-weight:500}.home-links small{display:block;color:var(--muted);font: .82rem/1.55 system-ui,sans-serif;margin-top:8px}.home-links .more{color:var(--accent);margin-top:12px}.home-contact{padding:22px 32px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:10px 22px;align-items:baseline;font:.86rem/1.5 system-ui,sans-serif}.home-contact h2{font:600 .78rem/1.5 system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;margin:0}.home-contact a{white-space:normal;overflow-wrap:anywhere}
+#software .repo-group{margin:28px 0 12px 210px;font-size:1.15rem;font-weight:400}#software .repo-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-left:210px}#software .repo-card{display:flex;flex-direction:column;gap:10px;min-width:0;padding:22px;border:1px solid var(--rule);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none}#software a.repo-card:hover,#software a.repo-card:focus-visible{background:#f5f8f8;border-color:var(--accent)}#software .repo-icon{width:68px;height:68px;display:block}#software .repo-card h3{font-size:1.35rem;font-weight:400;line-height:1.25;margin:0}#software .repo-card p{font-size:.96rem;line-height:1.55;margin:0}#software .repo-meta,#software .repo-open{font:.77rem/1.5 system-ui,sans-serif;color:var(--muted)}#software .repo-open{color:var(--accent);margin-top:auto;padding-top:8px}#software .repo-pending{background:#fafbfa}#software .collab-note{margin-left:210px;border-top:1px solid var(--rule);padding-top:14px}#software .collab-note h3{font-size:1.1rem;font-weight:500;margin:0}#software .collab-note p{margin:8px 0}
+@media(max-width:760px){.home-directions,.home-contact{padding-left:20px;padding-right:20px}.home-links{grid-template-columns:1fr}#software .repo-group,#software .repo-gallery,#software .collab-note{margin-left:0}}@media(max-width:520px){#software .repo-gallery{grid-template-columns:1fr}}
+</style>
+<style id="academic-editorial-layout">
+body{font-family:"Palatino Linotype",Palatino,"Book Antiqua", "URW Palladio L",serif;max-width:1160px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:minmax(0,1fr) 185px;column-gap:42px;align-items:start;line-height:1.65}
+body>.topbar{display:contents}body>.topbar>.brand{grid-column:1/-1;grid-row:1;display:block;font-size:1.85rem;font-weight:400;letter-spacing:-.025em;padding:24px 0 16px;border-bottom:1px solid var(--rule);margin-bottom:24px}
+body>.topbar>nav{grid-column:2;grid-row:2;display:flex;flex-direction:column;gap:0;align-items:stretch;border-left:1px solid var(--rule);padding:0 0 0 20px;font: .91rem/1.5 system-ui,sans-serif;position:sticky;top:24px}
+body>.topbar>nav a{padding:9px 0;white-space:normal}body>.topbar>nav a[aria-current="page"]{border-bottom:0;color:var(--accent);font-weight:600}
+body>main{grid-column:1;grid-row:2;width:100%;min-width:0;max-width:none;margin:0}.epigraph{padding:6px 12px 22px}.hero.home-hero{padding:24px 28px;border:1px solid var(--rule);background:#fff;max-width:none}.home-hero .academic-intro{max-width:none;font-size:1.08rem;line-height:1.72;text-align:justify;hyphens:auto;overflow-wrap:break-word}.academic-intro p{margin:0 0 1em}.academic-intro p:last-child{margin-bottom:0}.academic-intro .identity{font-style:italic;color:var(--accent)}.home-hero .academic-profile-links{max-width:none;justify-content:flex-start;gap:10px 20px;margin-top:22px;padding-top:15px}.home-contact{padding:20px 0;margin-top:20px}.section,.research-map{padding:24px 0 36px}.section-heading,.research-item,.pub,.timeline article{grid-template-columns:115px minmax(0,1fr);gap:20px}.offset,.subhead,.direction,.software-grid,#software .repo-gallery,#software .repo-group,#software .collab-note{margin-left:135px}footer{padding:20px 0}
+@media(max-width:760px){body{padding:0 16px;grid-template-columns:minmax(0,1fr) 112px;column-gap:14px}body>.topbar>.brand{font-size:1.5rem;padding:16px 0 10px;margin-bottom:16px}body>.topbar>nav{padding-left:10px;font-size:.76rem;position:static}body>.topbar>nav a{padding:8px 0}.hero.home-hero{padding:16px}.home-hero .academic-intro{font-size:1rem;text-align:left}.section-heading,.research-item,.pub,.timeline article{grid-template-columns:1fr;gap:8px}.offset,.subhead,.direction,.software-grid,#software .repo-gallery,#software .repo-group,#software .collab-note{margin-left:0}#software .repo-gallery,.map-grid{grid-template-columns:1fr}.epigraph{padding:4px 0 16px}.epigraph .translation br{display:none}}
+@media(max-width:480px){body{grid-template-columns:minmax(0,1fr) 88px;column-gap:10px;padding:0 10px}.hero.home-hero{padding:12px}.home-hero .academic-intro{font-size:.96rem}.academic-profile-links{font-size:.8rem}.home-contact{overflow-wrap:anywhere}.sanskrit{font-size:.85rem}}
+@media print{body{display:block;padding:0}body>.topbar>nav{display:none}body>.topbar>.brand{margin-bottom:10px}.hero.home-hero{border:0;padding:0}}
+</style>
+
+<style id="academic-editorial-final">
+body {
+    font-family: Palatino, "Palatino Linotype",
+                 "Book Antiqua", serif;
+    color: #222a30;
+    font-size: 16px;
+}
+body > .topbar, body > main {
+    max-width: 1050px;
+    width: calc(100% - 48px);
+    margin: auto;
+}
+body > .topbar {
+    display: block;
+    padding: 25px 0 18px;
+    border-bottom: 1px solid #d9dfe0;
+}
+.topbar .brand {
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -.025em;
+}
+body > main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 165px;
+    column-gap: 45px;
+    align-items: start;
+}
+.editorial-content {
+    min-width: 0;
+}
+.editorial-menu {
+    padding: 30px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font: 500 .87rem/1.5 system-ui, sans-serif;
+}
+.editorial-menu a {
+    color: #43525a;
+    text-decoration: none;
+}
+.editorial-menu a[aria-current="page"] {
+    font-weight: 700;
+    color: #172c37;
+}
+.editorial-menu a:hover {
+    text-decoration: underline;
+}
+.editorial-content .epigraph {
+    padding: 26px 0;
+}
+.editorial-content .home-hero {
+    padding: 22px 0 32px;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+}
+.home-hero .academic-intro {
+    max-width: none;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.8;
+    text-align: justify;
+    hyphens: auto;
+    border: 0;
+    padding: 0;
+    background: transparent;
+}
+.home-hero .academic-intro p {
+    margin: 0;
+    overflow-wrap: normal;
+}
+.home-hero .academic-intro a {
+    text-decoration-color: #a0afb4;
+}
+.home-hero .academic-profile-links {
+    display: flex;
+    align-items: center;
+    gap: 21px;
+    border: 0;
+    padding: 0;
+    margin: 25px 0 0;
+}
+.academic-profile-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #344d59;
+    width: 27px;
+    height: 30px;
+    text-decoration: none;
+}
+.academic-profile-links a:hover {
+    color: #111;
+}
+.academic-profile-links svg {
+    width: 23px;
+    height: 23px;
+}
+.editorial-content > .section,
+.editorial-content > .research-map {
+    padding: 28px 0;
+    border-top: 0;
+}
+.editorial-content .section-heading,
+.editorial-content .research-item,
+.editorial-content .pub,
+.editorial-content .timeline article {
+    grid-template-columns: 115px minmax(0, 1fr);
+    gap: 20px;
+}
+.editorial-content .offset,
+.editorial-content .direction,
+.editorial-content .subhead,
+.editorial-content .software-grid,
+.editorial-content #software .repo-gallery,
+.editorial-content #software .repo-group,
+.editorial-content #software .collab-note {
+    margin-left: 0;
+}
+.editorial-content footer {
+    padding: 18px 0;
+}
+@media (max-width: 700px) {
+    body > .topbar, body > main {
+        width: calc(100% - 36px);
+    }
+    body > main {
+        grid-template-columns: minmax(0, 1fr) 100px;
+        column-gap: 18px;
+    }
+    .editorial-menu {
+        font-size: .75rem;
+        gap: 12px;
+    }
+    .home-hero .academic-intro {
+        text-align: left;
+        font-size: .95rem;
+    }
+    .editorial-content .section-heading,
+    .editorial-content .research-item,
+    .editorial-content .pub,
+    .editorial-content .timeline article {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+    .editorial-content .map-grid,
+    .editorial-content #software .repo-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+
+<style id="academic-typography-v3">
+
+body {
+    color: #171717;
+    font-weight: 500;
+}
+
+.topbar .brand {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #171717;
+    font-size: 1.85rem;
+    font-weight: 800;
+    line-height: 1.25;
+    text-decoration: none;
+}
+
+.brand .hindi-name {
+    display: block;
+    font-family: "Kohinoor Devanagari",
+                 "Noto Sans Devanagari",
+                 "Devanagari Sangam MN", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    margin-top: 5px;
+}
+
+body nav.editorial-menu {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    flex-wrap: nowrap !important;
+    gap: 15px;
+}
+
+body nav.editorial-menu > a {
+    display: block !important;
+    width: 100%;
+    color: #222222;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: normal;
+}
+
+.home-hero .academic-intro,
+.home-hero .academic-intro p {
+    color: #171717;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: justify;
+    border: none;
+}
+
+.home-hero .academic-intro .identity {
+    color: inherit;
+    font-weight: inherit;
+    font-style: normal;
+    font-size: inherit;
+}
+
+.home-hero .academic-intro a {
+    color: inherit;
+    font-weight: inherit;
+    text-decoration-color: #929292;
+}
+
+@media (max-width: 700px) {
+    .home-hero .academic-intro,
+    .home-hero .academic-intro p {
+        text-align: left;
+        font-size: .95rem;
+    }
+
+    .topbar .brand {
+        font-size: 1.6rem;
+    }
+
+    .brand .hindi-name {
+        font-size: 1.2rem;
+    }
+}
+
+</style>
+
+</head>
+<body><header class="topbar" id="top"><a class="brand" href="index.html">Siddharth Sharma<span class="hindi-name" lang="hi">सिद्धार्थ शर्मा</span></a></header><main><div class="editorial-content"><section class="genealogy"><h1>Mathematical Genealogy</h1><p>Doctoral ancestry through Doron Levy. Select a name to inspect its lineage; expand branches to explore earlier generations.</p><p class="note">Expanded transcription of the supplied genealogy. Some historical branches remain incomplete; early links represent academic mentorship, not necessarily formal doctorates.</p><div class="tools"><input id="search" list="names" placeholder="Find a mathematician" aria-label="Find a mathematician"><datalist id="names"></datalist><button id="find">Find</button><button id="expand">Expand all</button><button id="reset">Reset</button><button id="plus">+</button><button id="minus">−</button></div><div id="viewport"><svg id="graph" aria-label="Interactive doctoral ancestry graph"></svg></div><p id="details" aria-live="polite"></p><button id="toggle">Expand / collapse selected advisors</button><p class="note">Source: <a href="https://math.umd.edu/~dlevy/resources/Geneology-Levy.png">Doron Levy’s compiled genealogy</a>; <a href="https://www.mathgenealogy.org/">Mathematics Genealogy Project</a>. Original interactive layout.</p></section></div><nav class="editorial-menu" aria-label="Primary navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="software.html">Software</a><a href="background.html">Background</a><a href="mathematics.html">Beyond Biophysics</a><a href="CV_2026.pdf">CV ↗</a><a href="genealogy.html" aria-current="page">Mathematical Genealogy</a></nav></main><style>.genealogy{padding:24px 0}.genealogy h1{font-size:1.7rem}.genealogy .note{font-size:.85rem;color:#555}.tools{display:flex;flex-wrap:wrap;gap:6px;margin:15px 0}.tools input{min-width:0;max-width:100%;padding:7px}.genealogy button{background:white;color:#222;border:1px solid #aaa;padding:7px;cursor:pointer}#viewport{height:65vh;min-height:350px;border:1px solid #ccc;overflow:hidden;touch-action:none}#graph{width:100%;height:100%;cursor:grab}#graph g.node{cursor:pointer}#graph text{font-family:Palatino,serif;fill:#222;pointer-events:none}#graph rect{fill:#fff;stroke:#888}#graph .selected rect{stroke:#111;stroke-width:3;fill:#e8e8e8}#graph .route{stroke:#222;stroke-width:3}</style><script>const parents={"Siddharth Sharma": ["Doron Levy"], "Doron Levy": ["Eitan Tadmor"], "Eitan Tadmor": ["Saul Abarbanel"], "Saul Abarbanel": ["Leon Trilling"], "Leon Trilling": ["Paco Axel Lagerstrom"], "Paco Axel Lagerstrom": ["Salomon Bochner"], "Salomon Bochner": ["Erhard Schmidt"], "Erhard Schmidt": ["David Hilbert"], "David Hilbert": ["Ferdinand von Lindemann"], "Ferdinand von Lindemann": ["Felix Klein"], "Felix Klein": ["Rudolf Lipschitz", "Julius Plücker"], "Rudolf Lipschitz": ["Martin Ohm", "Gustav Peter Lejeune Dirichlet"], "Martin Ohm": ["Karl Christian von Langsdorf"], "Karl Christian von Langsdorf": ["Abraham Gotthelf Kästner"], "Abraham Gotthelf Kästner": ["Christian August Hausen"], "Christian August Hausen": ["Johann Andreas Planer", "Johann Christoph Wichmannshausen"], "Johann Andreas Planer": ["Rudolf Jakob Camerarius", "Johann Fuchs"], "Rudolf Jakob Camerarius": ["Elias Rudolph Camerarius Sr.", "Georg Balthasar Metzger"], "Elias Rudolph Camerarius Sr.": ["Georg Balthasar Metzger"], "Georg Balthasar Metzger": ["Johann Georg Macasius", "Emanuel Stupanus"], "Johann Georg Macasius": ["Balthasar Widmarter"], "Balthasar Widmarter": ["Werner Rolfinck"], "Werner Rolfinck": ["Daniel Sennert", "Adriaan van den Spiegel"], "Daniel Sennert": ["Jacob Martini", "Jan Jessenius"], "Jacob Martini": ["Cornelius Martini"], "Cornelius Martini": ["Duncan Liddel"], "Duncan Liddel": ["Paul Wittich"], "Paul Wittich": [], "Julius Plücker": ["Christian Ludwig Gerling"], "Christian Ludwig Gerling": ["Carl Friedrich Gauss"], "Carl Friedrich Gauss": ["Johann Friedrich Pfaff"], "Johann Friedrich Pfaff": ["Abraham Gotthelf Kästner", "Johann Elert Bode"], "Johann Elert Bode": ["Johann Georg Büsch"], "Johann Georg Büsch": ["Christian Eberhard Weismann"], "Christian Eberhard Weismann": ["Michael Förtsch", "Christoph Reuchlin"], "Michael Förtsch": ["Kilian Rudrauf"], "Kilian Rudrauf": [], "Christoph Reuchlin": [], "Gustav Peter Lejeune Dirichlet": ["Siméon Denis Poisson", "Jean Baptiste Joseph Fourier"], "Siméon Denis Poisson": ["Pierre-Simon Laplace", "Joseph Louis Lagrange"], "Pierre-Simon Laplace": ["Jean le Rond d’Alembert"], "Jean le Rond d’Alembert": [], "Jean Baptiste Joseph Fourier": ["Joseph Louis Lagrange"], "Joseph Louis Lagrange": ["Leonhard Euler", "Giovanni Battista Beccaria"], "Leonhard Euler": ["Johann Bernoulli"], "Johann Bernoulli": ["Jacob Bernoulli", "Nicolas Eglinger"], "Jacob Bernoulli": ["Nicolas Malebranche", "Peter Werenfels"], "Nicolas Malebranche": ["Gottfried Wilhelm Leibniz"], "Gottfried Wilhelm Leibniz": ["Jakob Thomasius", "Erhard Weigel", "Christiaan Huygens", "Bartholomäus Leonhard Schwendendörffer"], "Jakob Thomasius": ["Friedrich Leibniz"], "Friedrich Leibniz": [], "Giovanni Battista Beccaria": [], "Nicolas Eglinger": ["Johann Caspar Bauhin", "Emanuel Stupanus"], "Johann Caspar Bauhin": ["Emanuel Stupanus"], "Emanuel Stupanus": ["Sebastian Beck", "Peter Ryff"], "Sebastian Beck": ["Johann Jakob Grynaeus"], "Johann Jakob Grynaeus": ["Jacob Andreae"], "Jacob Andreae": [], "Peter Ryff": [], "Peter Werenfels": ["Theodor Zwinger Jr."], "Theodor Zwinger Jr.": ["Bartholomäus Leonhard Schwendendörffer"], "Bartholomäus Leonhard Schwendendörffer": [], "Erhard Weigel": ["Philipp Müller"], "Philipp Müller": ["Christoph Meurer"], "Christoph Meurer": [], "Christiaan Huygens": ["Jan Jansz Stampioen Jr.", "Frans van Schooten Jr."], "Jan Jansz Stampioen Jr.": [], "Frans van Schooten Jr.": ["Jacobus Golius", "Marin Mersenne"], "Jacobus Golius": ["Thomas Erpenius"], "Thomas Erpenius": ["Joseph Justus Scaliger"], "Joseph Justus Scaliger": ["Adrien Turnèbe"], "Adrien Turnèbe": ["Jacques Toussain"], "Jacques Toussain": ["Guillaume Budé"], "Guillaume Budé": ["Georgius Hermonymus"], "Georgius Hermonymus": [], "Marin Mersenne": [], "Johann Christoph Wichmannshausen": ["Otto Mencke"], "Otto Mencke": ["Jakob Thomasius"], "Johann Fuchs": ["Michael Walther Jr."], "Michael Walther Jr.": ["Johann Andreas Quenstedt"], "Johann Andreas Quenstedt": ["Georg Calixt", "Christoph Notnagel"], "Georg Calixt": ["Johannes Caselius"], "Johannes Caselius": ["Philipp Melanchthon"], "Philipp Melanchthon": ["Johannes Stöffler"], "Johannes Stöffler": [], "Christoph Notnagel": ["Ambrosius Rhodius"], "Ambrosius Rhodius": ["Melchior Jöstel"], "Melchior Jöstel": ["Andreas Schato"], "Andreas Schato": ["Sebastian Theodoricus Dietrich"], "Sebastian Theodoricus Dietrich": ["Georg Joachim Rheticus"], "Georg Joachim Rheticus": ["Nicolaus Copernicus"], "Nicolaus Copernicus": ["Domenico Maria Novara da Ferrara", "Leonard Vitreatoris von Dobschütz"], "Domenico Maria Novara da Ferrara": ["Johannes Regiomontanus", "Luca Pacioli"], "Johannes Regiomontanus": ["Georg von Peuerbach", "Basilios Bessarion"], "Georg von Peuerbach": ["Johannes von Gmunden"], "Johannes von Gmunden": ["Heinrich von Langenstein"], "Heinrich von Langenstein": [], "Leonard Vitreatoris von Dobschütz": [], "Luca Pacioli": [], "Basilios Bessarion": ["Georgios Plethon Gemistos"], "Georgios Plethon Gemistos": ["Demetrios Kydones", "Elissaeus Judaeus"], "Demetrios Kydones": ["Nilos Kabasilas"], "Nilos Kabasilas": [], "Elissaeus Judaeus": [], "Adriaan van den Spiegel": ["Girolamo Fabrici d’Acquapendente"], "Girolamo Fabrici d’Acquapendente": [], "Jan Jessenius": ["Moritz Valentin Steinmetz"], "Moritz Valentin Steinmetz": []},meta={"Siddharth Sharma": "University of Maryland · 2023", "Doron Levy": "Tel Aviv University · 1997", "Eitan Tadmor": "Tel Aviv University · 1978", "Saul Abarbanel": "MIT · 1959", "Leon Trilling": "Caltech · 1948", "Paco Axel Lagerstrom": "Princeton · 1942", "Salomon Bochner": "Berlin · 1921", "Erhard Schmidt": "Göttingen · 1905", "David Hilbert": "Königsberg · 1885", "Ferdinand von Lindemann": "Erlangen · 1873", "Felix Klein": "Bonn · 1868"},root='Siddharth Sharma';let expanded=new Set([root,'Doron Levy','Eitan Tadmor','Saul Abarbanel']),selected=root,zoom=1,dx=0,dy=0;const svg=document.querySelector('#graph'),ns='http://www.w3.org/2000/svg';function el(tag,a,p){let e=document.createElementNS(ns,tag);for(let k in a)e.setAttribute(k,a[k]);p.append(e);return e}function draw(){let levels={},depth={},edges=[];function visit(n,d){if(depth[n]!==undefined&&depth[n]>=d)return;depth[n]=d;if(expanded.has(n))for(let p of parents[n])visit(p,d+1)}visit(root,0);for(let n in depth)(levels[depth[n]]??=[]).push(n);let max=Math.max(...Object.values(levels).map(x=>x.length)),w=Math.max(650,max*230),h=(Math.max(...Object.values(depth))+1)*95+40,pos={};for(let d in levels)levels[d].forEach((n,i)=>pos[n]=[w/2+(i-(levels[d].length-1)/2)*230,h-45-Number(d)*95]);svg.replaceChildren();svg.setAttribute('viewBox',`0 0 ${w} ${h}`);let g=el('g',{transform:`translate(${dx} ${dy}) scale(${zoom})`},svg);let route=new Set([selected]);let memo=new Map();function trace(n){if(n===selected)return true;if(memo.has(n))return memo.get(n);let yes=false;for(let p of parents[n])if(trace(p)){route.add(n);yes=true}memo.set(n,yes);return yes}trace(root);for(let n in pos)if(expanded.has(n))for(let p of parents[n])if(pos[p]){let [x,y]=pos[n],[u,v]=pos[p];el('path',{d:`M${x} ${y-24} C${x} ${y-55} ${u} ${v+55} ${u} ${v+24}`,fill:'none',stroke:'#aaa',class:route.has(n)&&route.has(p)?'route':''},g)}for(let n in pos){let [x,y]=pos[n],a=el('g',{class:'node '+(n===selected?'selected':''),tabindex:0,role:'button','aria-label':n},g);el('rect',{x:x-108,y:y-24,width:216,height:48,rx:3},a);el('text',{x,y:y-3,'text-anchor':'middle','font-size':13,'font-weight':600},a).textContent=n;el('text',{x,y:y+13,'text-anchor':'middle','font-size':10},a).textContent=(meta[n]||'')+(parents[n].length&&!expanded.has(n)?'  [+]':'');a.onclick=()=>{selected=n;draw()};a.onkeydown=e=>{if(e.key==='Enter'){selected=n;draw()}}}document.querySelector('#details').textContent=selected+' — '+(meta[selected]||'Historical record')+'; recorded advisors: '+(parents[selected].join(', ')||'not included in this transcription');}function reset(){zoom=1;dx=dy=0;draw()}document.querySelector('#expand').onclick=()=>{expanded=new Set(Object.keys(parents));reset()};document.querySelector('#reset').onclick=()=>{expanded=new Set([root,'Doron Levy','Eitan Tadmor','Saul Abarbanel']);selected=root;reset()};document.querySelector('#toggle').onclick=()=>{expanded.has(selected)?expanded.delete(selected):expanded.add(selected);draw()};for(let n in parents){let o=document.createElement('option');o.value=n;document.querySelector('#names').append(o)}document.querySelector('#find').onclick=()=>{let q=document.querySelector('#search').value.toLowerCase();let n=Object.keys(parents).find(n=>n.toLowerCase()===q)||Object.keys(parents).find(n=>n.toLowerCase().includes(q));if(n&&q){selected=n;expanded=new Set(Object.keys(parents));reset()}};document.querySelector('#plus').onclick=()=>{zoom*=1.25;draw()};document.querySelector('#minus').onclick=()=>{zoom/=1.25;draw()};let drag=null;svg.addEventListener('pointerdown',e=>{if(e.target.closest('.node'))return;drag=[e.clientX,e.clientY];svg.setPointerCapture(e.pointerId)});svg.addEventListener('pointermove',e=>{if(!drag)return;let f=svg.viewBox.baseVal.width/svg.clientWidth;dx+=(e.clientX-drag[0])*f;dy+=(e.clientY-drag[1])*f;drag=[e.clientX,e.clientY];draw()});svg.addEventListener('pointerup',()=>drag=null);svg.addEventListener('pointercancel',()=>drag=null);draw();</script></body></html>
