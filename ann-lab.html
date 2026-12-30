@@ -6,13 +6,20 @@
 :root{--ink:#232a2d;--muted:#59666c;--line:#d1d8d8;--paper:#fff;--blue:#23658d;--orange:#b35f31;--green:#24745b;--pale:#f5f7f7}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 Georgia,'Times New Roman',serif}a{color:#235d79;text-underline-offset:3px}header,main,footer{max-width:1120px;margin:auto;padding:0 26px}header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;padding-bottom:14px;border-bottom:1px solid var(--line)}header strong{font-size:23px}header nav{display:flex;gap:19px;flex-wrap:wrap;font-size:15px}h1,h2,h3{line-height:1.18}h1{font-size:clamp(30px,4vw,46px);margin:30px 0 14px;letter-spacing:-.025em}h2{font-size:26px;margin:36px 0 14px}h3{font-size:19px;margin:0 0 10px}p{margin:10px 0 16px}.lede{font-size:19px;max-width:900px}.jump{font:15px/1.5 system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:0 0 17px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{border:1px solid var(--line);padding:16px;min-width:0;border-radius:4px}.caption,small{display:block;font:13px/1.5 system-ui,sans-serif;color:var(--muted);margin:7px 0 0}canvas{width:100%;height:auto;display:block;background:white}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:15px 0}.controls label{font:14px system-ui,sans-serif;display:inline-flex;align-items:center;gap:7px;flex-wrap:wrap}button,select,input{font:14px system-ui,sans-serif}button,select{border:1px solid #adbabc;background:white;color:var(--ink);padding:8px 12px;border-radius:4px}button{cursor:pointer}button.primary{background:var(--blue);color:white;border-color:var(--blue)}button:disabled{opacity:.45;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:3px}.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:12px 0}.stats div{padding:10px;background:var(--pale);min-width:0}.stats b{display:block;font:600 19px/1.4 system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.stats span{font:12px system-ui,sans-serif;color:var(--muted)}#status{font:14px system-ui,sans-serif;background:var(--pale);padding:10px 13px;border-left:3px solid var(--blue)}.phaseband{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;font:12px/1.3 system-ui,sans-serif;margin:12px 0}.phaseband span{border:1px solid var(--line);padding:8px;text-align:center}.phaseband .active{background:#e2eef3;border-color:var(--blue);font-weight:700}.formula{background:var(--pale);padding:12px 14px;font:17px/1.5 Georgia,serif;overflow-wrap:anywhere;margin:11px 0}.num{font:13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.math-table{width:100%;border-collapse:collapse;font:14px/1.45 system-ui,sans-serif}.math-table th,.math-table td{padding:8px 5px;border-bottom:1px solid #e1e5e5;text-align:left;vertical-align:top}.math-table th{font-weight:600;color:var(--muted)}.math-table td:last-child{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.matrix{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:3px;margin:7px 0 14px}.matrix span{text-align:center;padding:7px 2px;font:11px ui-monospace,monospace;border-radius:2px}.matrixpair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.bars{margin:10px 0}.barrow{display:grid;grid-template-columns:minmax(108px,1fr) 2fr minmax(75px,1fr);gap:7px;align-items:center;font:12px system-ui,sans-serif;margin:9px 0}.bartrack{height:12px;background:#f2f3f3;position:relative}.bartrack:after{content:'';position:absolute;left:50%;height:100%;width:1px;background:#6e797c}.barfill{position:absolute;top:2px;height:8px}.comparison{margin-top:18px}.comparison td:first-child{width:23%;font-weight:600}.comparison td{width:38.5%}.systems{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:15px 0}.system{padding:17px;border:1px solid var(--line)}.flow{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;font:14px system-ui,sans-serif;margin:14px 0}.flow span{padding:11px;border:1px solid var(--line);background:#f4f7f7;text-align:center;flex:1;min-width:90px}.loop{color:var(--green);font:14px/1.5 system-ui,sans-serif;text-align:center}.references{font-size:14px;line-height:1.6}.references li{margin-bottom:7px}footer{padding:25px 26px;border-top:1px solid var(--line);margin-top:40px;font-size:14px;color:var(--muted)}.tag{font:12px system-ui,sans-serif;color:var(--muted);margin-top:4px}.note{border-left:3px solid var(--green);padding:0 0 0 14px}.wide{margin-top:18px}
 @media(max-width:750px){header,main{padding-left:15px;padding-right:15px}.grid,.systems{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.phaseband{grid-template-columns:repeat(3,1fr)}.matrixpair{grid-template-columns:1fr}.panel{padding:12px}.comparison{font-size:12px}.comparison td,.comparison th{padding:6px 4px}.barrow{grid-template-columns:100px 1fr 78px}}
+.spatial-pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+#spatial3d{cursor:grab;touch-action:none}#spatial3d:active{cursor:grabbing}
+.spatial-controls{margin:12px 0}.spatial-controls label{font-size:13px}
+.inferred-preview{display:grid;grid-template-columns:minmax(140px,230px) minmax(0,1fr);align-items:start;gap:21px}
+.inferred-preview img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+#spStats{min-height:2em}
+@media(max-width:750px){.spatial-pair,.inferred-preview{grid-template-columns:1fr}.inferred-preview img{max-width:300px;margin:auto}}
 </style>
 </head><body>
 <header><a href="index.html"><strong>Siddharth Sharma</strong></a><nav aria-label="Primary navigation"><a href="research.html">Research</a><a href="avalanche.html">Collective dynamics</a><a href="physiology.html">Physiological control</a></nav></header>
 <main>
 <h1>The calculus of learning</h1>
 <p class="lede">How does a network of simple computing units learn a nonlinear task? The experiment below follows an artificial neural network from its first prediction to its successive parameter updates. It provides a mathematical reference point for asking how living networks achieve reliable computation under physical and physiological constraints.</p>
-<nav class="jump" aria-label="On this page"><a href="#experiment">Experiment</a><a href="#landscape">Loss landscape</a><a href="#calculus">Backpropagation and product rule</a><a href="#comparison">Artificial and biological computation</a></nav>
+<nav class="jump" aria-label="On this page"><a href="#experiment">Experiment</a><a href="#landscape">Loss landscape</a><a href="#calculus">Backpropagation and product rule</a><a href="#comparison">Artificial and biological computation</a><a href="#spatial-networks">3D recurrent population</a></nav>
 
 <section id="experiment"><h2>The problem</h2>
 <p>Given two coordinates (x₁, x₂) in [−1, 1]², predict class 1 if x₁x₂ &gt; 0 and class 0 otherwise. Opposite quadrants share a class. The labels are supplied, so this is supervised classification, not unsupervised clustering. A linear separator cannot solve the task. A 2–4–3–1 network uses two tanh hidden layers and a sigmoid output, with 23 weights and 8 biases. It minimizes mean binary cross-entropy over 240 training examples; a separate 240-example test set measures generalization.</p>
@@ -47,6 +54,27 @@
 <div class="system"><h3>Artificial example</h3><div class="flow"><span>Input<br>x₁, x₂</span><b aria-hidden="true">→</b><span>Hidden<br>representations</span><b aria-hidden="true">→</b><span>Prediction<br>p(y = 1)</span></div><div class="loop">← Explicit error derivatives and batch weight updates</div><p class="caption">A specified label, loss and differentiable computational graph determine the exact training update.</p></div>
 <div class="system"><h3>Living neural control</h3><div class="flow"><span>Sensory and internal signals</span><b aria-hidden="true">⇄</b><span>Recurrent neural populations</span><b aria-hidden="true">⇄</b><span>Organ physiology</span></div><div class="loop">↖ Physical feedback, local adaptation and regulation ↙</div><p class="caption">Conceptual schematic, not a simulated biological circuit. Multiple time scales, recurrent interactions and feedback constrain possible mechanisms.</p></div>
 </div>
+<!-- SPATIAL-NETWORK-V8 -->
+<section id="spatial-networks" aria-labelledby="spatial-title">
+<h3 id="spatial-title" style="margin-top:26px">From a layered graph to a recurrent spatial network</h3>
+<p>Compare the fixed computational graph of the classifier with a population in three-dimensional space. In the latter, some neurons contact many others, most have relatively few outgoing connections, and directed cycles permit signals to return to previously active regions. This is a synthetic, reproducible spatial network with a prescribed truncated power-law out-degree distribution, not a claim that all biological networks are scale-free.</p>
+<div class="spatial-pair">
+<section class="panel"><h3>Feedforward classifier</h3><canvas id="ffgraph" width="480" height="450" aria-label="Two inputs, four first hidden units, three second hidden units and one output arranged in directed layers"></canvas><small>Actual architecture of the classifier above: 10 units, 23 directed connections, no feedback cycles. The drawing shows architecture rather than learned weights.</small></section>
+<section class="panel"><h3>Recurrent spatial population</h3><canvas id="spatial3d" width="480" height="450" tabindex="0" aria-label="Rotatable three dimensional directed recurrent network. Select a node by clicking or use the neuron selector below."></canvas><small>Blue nodes: excitatory; rust: inhibitory. Node radius represents outgoing degree. Gold flashes indicate simulated spikes; colored traveling dots indicate actual signal deliveries. Drag to rotate or use the controls below.</small></section>
+</div>
+<div class="controls spatial-controls"><button class="primary" id="spRun">Start simulation</button><button id="spStep">Advance 0.10</button><button id="spStim">Stimulate neuron</button><button id="spReset">Reset activity</button><label>Neuron <input id="spNeuron" type="number" min="1" max="192" step="1" value="1" style="width:65px"></label><label>View <select id="spEdges"><option value="all">All connections</option><option value="focus">Selected neighborhood</option><option value="activity">Signals in transit</option></select></label></div>
+<div class="controls spatial-controls"><label>Azimuth <input id="spAz" type="range" min="-180" max="180" value="-32"></label><label>Elevation <input id="spEl" type="range" min="-80" max="80" value="22"></label><label>Speed <select id="spSpeed"><option value=".35">0.35×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label></div>
+<p id="spStats" class="num" role="status" aria-live="off"></p>
+<div class="spatial-pair">
+<section class="panel"><h3>Distribution of outgoing connections</h3><canvas id="spDegree" width="480" height="252" aria-label="Logarithmic complementary cumulative degree distribution, empirical and prescribed"></canvas><small>Observed survival function P(K ≥ k) for this realization (blue), compared with the discrete truncated power-law sampling law (gray). This is an imposed topology, not a fit to experimental data.</small></section>
+<section class="panel"><h3>Population spike history</h3><canvas id="spRaster" width="480" height="252" aria-label="Raster of spikes produced by the event-driven model"></canvas><small>Time runs horizontally; every dot is a simulated firing event. The horizontal green band marks the selected neuron.</small></section>
+</div>
+<div class="panel wide"><h3>A single càdlàg neural trajectory</h3><canvas id="spTrace" width="990" height="240" aria-label="Selected neuron state decaying between actual jumps, plus its right-continuous counting process"></canvas><small>Upper trace: the selected neuron's leaky state, with threshold-triggered resets. Lower trace: its integer-valued spike-counting process, drawn with right-continuous steps. Both come from the same simulation.</small></div>
+<p><strong>What is being simulated?</strong> Positions are sampled inside an ellipsoid. The number of outgoing connections is drawn from P(K=k) ∝ k<sup>−2</sup> for k = 2,…,40; target selection favors spatial proximity but permits long connections. Connections carry delayed positive or negative input jumps. The dynamics combine exponential relaxation with randomly arriving excitatory input and threshold-triggered firing and reset. All quantities are illustrative model units, not calibrated physiological measurements. This is an event-driven stochastic network example, not the research simulator or a trained spiking classifier.</p>
+<p>The processes governing the arrival counts and the jump trajectories are càdlàg. Unlike the layered classifier, the recurrent circuit has no imposed sequence of layer evaluations and no specified global loss or backpropagation algorithm. Its topology, internal state and event history affect the response. This comparison concerns network architecture and information dynamics; it does not imply that recurrent artificial neural networks or biological feedback are incapable of gradient-like learning.</p>
+<p>For the mathematical definition and the literature, see <a href="avalanche.html#cadlag">Càdlàg stochastic processes and jump-driven SDEs</a>.</p>
+<div class="panel wide inferred-preview"><a href="assets/research/brain-graph.png" aria-label="Open the full brain population graph figure"><img src="assets/research/brain-graph.png" alt="Research figure showing inferred temporal influence graph and degree distributions from brain population recordings" loading="lazy" width="1024" height="1536"></a><div><h3>From recorded activity to an inferred network</h3><p>The 3D simulation above is a transparent model with a known graph. In the brain–kidney research, the inverse problem is different: estimate directed temporal relationships from recorded neural activity and study the resulting population statistics. The accompanying manuscript figure shows that inference pipeline and degree distributions.</p><p>These inferred edges represent functional temporal influence under the inference procedure, not independently verified anatomical synapses. Read more about the <a href="avalanche.html#inferred-neural-graph">inferred neural graph</a> or <a href="physiology.html">brain–kidney physiological regulation</a>.</p></div></div>
+</section>
 <table class="math-table comparison"><thead><tr><th>Feature</th><th>Feedforward demonstration</th><th>Biological neural systems</th></tr></thead><tbody>
 <tr><td>Architecture</td><td>Fixed directed layers; a unit is evaluated once in a pass.</td><td>Anatomical layers can coexist with extensive lateral and recurrent connections; activity unfolds through time.</td></tr>
 <tr><td>Signal</td><td>Real-valued activations, synchronized evaluations.</td><td>Spikes, graded potentials, synaptic and biochemical signals; delays and state dependence.</td></tr>
@@ -56,7 +84,7 @@
 </tbody></table>
 <h3 style="margin-top:25px">An engineering inverse problem</h3>
 <p>My interest is in how neural populations generate, process and transfer information to accomplish tasks, both within the nervous system and as part of the regulation of other organs. The question is whether we can infer the distributed engineering principles behind this functional reliability and eventually use them to design artificial adaptive systems. Organs offer a particularly useful experimental setting because many consequences of control can be observed in physical units: pressure, flow, volume, temperature, solute separation and transport, electrical activity and endocrine regulation. The kidney is a natural test case through its coupled vascular, nephron and neural dynamics.</p>
-<p>These measurements support complementary lines of investigation. In <a href="avalanche.html">collective neural dynamics</a>, I examine heterogeneous network architecture, avalanche geometry and heavy-tailed population statistics, including ongoing Jiang-type simulations. In <a href="physiology.html">brain–kidney regulation</a>, I investigate how distributed neural control interacts with measurable vascular and tubular function. Candidate mechanisms can be evaluated by perturbing model architecture, delays, resources and feedback and comparing predictions with independent observations. Heavy tails by themselves do not establish optimal control or computation; task-specific performance and physiological validation are separate requirements.</p>
+<p>These measurements support complementary lines of investigation. In <a href="avalanche.html">collective neural dynamics</a>, I examine heterogeneous network architecture, avalanche geometry and heavy-tailed population statistics, including ongoing simulations of jump-driven stochastic differential equations and <a href="avalanche.html#cadlag">càdlàg neural processes</a>. In <a href="physiology.html">brain–kidney regulation</a>, I investigate how distributed neural control interacts with measurable vascular and tubular function. Candidate mechanisms can be evaluated by perturbing model architecture, delays, resources and feedback and comparing predictions with independent observations. Heavy tails by themselves do not establish optimal control or computation; task-specific performance and physiological validation are separate requirements.</p>
 <p class="note">The intended bridge is from observable statistical structure to dynamics and finally to function. The present artificial task illustrates why a learning rule works mathematically. The biological research asks what analogous principles are physically realizable, and which ones living systems actually use.</p>
 <h3>Selected reading</h3><ol class="references"><li>Rumelhart, Hinton &amp; Williams (1986), <a href="https://doi.org/10.1038/323533a0">Learning representations by back-propagating errors</a>, Nature.</li><li>Cybenko (1989), <a href="https://doi.org/10.1007/BF02551274">Approximation by superpositions of a sigmoidal function</a>, Mathematics of Control, Signals and Systems.</li><li>Lillicrap et al. (2020), <a href="https://doi.org/10.1038/s41583-020-0277-3">Backpropagation and the brain</a>, Nature Reviews Neuroscience.</li><li>Bellec et al. (2020), <a href="https://doi.org/10.1038/s41467-020-17236-y">A solution to the learning dilemma for recurrent networks of spiking neurons</a>, Nature Communications.</li><li>Harris &amp; Shepherd (2015), <a href="https://doi.org/10.1038/nn.3917">The neocortical circuit: themes and variations</a>, Nature Neuroscience.</li><li>Laughlin &amp; Sejnowski (2003), <a href="https://doi.org/10.1126/science.1089662">Communication in neuronal networks</a>, Science.</li></ol>
 </section>
@@ -118,4 +146,106 @@ $('x1').oninput=$('x2').oninput=()=>setSel(+$('x1').value,+$('x2').value);$('fie
 init();
 function animate(){if(running&&phase>=0&&phase<4)drawNet();requestAnimationFrame(animate)}
 requestAnimationFrame(animate);
+</script>
+<script>
+(function spatialNetwork(){
+'use strict';
+const by=id=>document.getElementById(id), N=192, KMIN=2, KMAX=40, EXP=2, TAU=.105, REF=.025, RATE=5.0, WINDOW=3, MAXTIME=600;
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), dist=(p,q)=>Math.hypot(...p.map((x,i)=>x-q[i]));
+let gs=9841, ds=33187;
+function gr(){gs=(Math.imul(gs,1664525)+1013904223)>>>0;return (gs+.5)/4294967296}
+function dr(){ds=(Math.imul(ds,1664525)+1013904223)>>>0;return (ds+.5)/4294967296}
+const probs=Array.from({length:KMAX-KMIN+1},(_,i)=>(i+KMIN)**(-EXP)),sum=probs.reduce((a,b)=>a+b,0);
+function degree(){let r=gr()*sum;for(let i=0;i<probs.length;i++){r-=probs[i];if(r<=0)return i+KMIN}return KMAX}
+function build(){
+ const positions=Array.from({length:N},()=>{let z=2*gr()-1,a=2*Math.PI*gr(),r=Math.cbrt(gr()),h=Math.sqrt(1-z*z);return [r*h*Math.cos(a),r*h*Math.sin(a)*.79,r*z*.89]});
+ const inh=positions.map(()=>gr()<.2), edges=[], out=positions.map(()=>[]), indeg=new Int32Array(N);
+ for(let i=0;i<N;i++){
+   let k=degree(), candidates=positions.map((p,j)=>i===j?0:Math.exp(-dist(positions[i],p)/.50));
+   for(let m=0;m<k;m++){
+    let w=candidates.reduce((a,b)=>a+b,0)*gr(),j=candidates.findIndex(a=>(w-=a)<=0&&a>0);
+    if(j<0)j=candidates.findIndex(x=>x>0);candidates[j]=0;
+    let len=dist(positions[i],positions[j]),edge={from:i,to:j,delay:.035+.075*len,weight:(inh[i]?-1:1)*(.13+.19*gr()),id:edges.length};
+    edges.push(edge);out[i].push(edge);indeg[j]++;
+   }
+ }
+ return {positions,inh,edges,out,indeg};
+}
+const G=build(), ks=G.out.map(a=>a.length), hub=ks.indexOf(Math.max(...ks));
+let sel=hub, time=0, state,lastAt,refractory,counts,lastSpike,trace,heap,spikes,flights,nextExt,totalSpikes,totalArrivals,running=false,raf=0,lastWall=0,lastDraw=0,drag=null,screen=[];
+function push(e){let j=heap.length;heap.push(e);while(j>0){let p=(j-1)>>1;if(heap[p].t<=e.t)break;heap[j]=heap[p];j=p}heap[j]=e}
+function pop(){let top=heap[0],x=heap.pop();if(heap.length){let j=0;while(true){let a=2*j+1,b=a+1;if(a>=heap.length)break;let k=b<heap.length&&heap[b].t<heap[a].t?b:a;if(heap[k].t>=x.t)break;heap[j]=heap[k];j=k}heap[j]=x}return top}
+const wait=()=>-Math.log(dr())/(RATE*N);
+function resetDynamics(){ds=33187;time=0;state=new Float64Array(N);lastAt=new Float64Array(N);refractory=new Float64Array(N);counts=new Int32Array(N);lastSpike=Array(N).fill(-Infinity);trace=Array.from({length:N},()=>[{t:0,x:0,n:0}]);heap=[];spikes=[];flights=[];nextExt=wait();totalSpikes=0;totalArrivals=0}
+const valueAt=(i,t)=>state[i]*Math.exp(-(t-lastAt[i])/TAU);
+function deliver(i,t,w){
+ totalArrivals++;let x=valueAt(i,t);if(t<refractory[i])x=0;else{x+=w;if(x>=1){x=0;counts[i]++;totalSpikes++;lastSpike[i]=t;refractory[i]=t+REF;spikes.push({i,t});for(const e of G.out[i]){const arrival=t+e.delay;push({t:arrival,i:e.to,w:e.weight});flights.push({e,start:t,end:arrival})}}}
+ state[i]=x;lastAt[i]=t;trace[i].push({t,x,n:counts[i]});
+}
+function advance(dt){
+ const end=Math.min(MAXTIME,time+dt);
+ while(true){let t=Math.min(nextExt,heap.length?heap[0].t:Infinity);if(t>end)break;
+  if(nextExt<=t){let i=Math.floor(dr()*N),w=.40+.54*dr();deliver(i,t,w);nextExt=t+wait()}
+  else{let ev=pop();deliver(ev.i,ev.t,ev.w)}
+ }
+ time=end;spikes=spikes.filter(e=>e.t>=time-WINDOW-.2);flights=flights.filter(e=>e.end>=time);
+ for(let tr of trace){let j=0;while(j+1<tr.length&&tr[j+1].t<time-WINDOW-.1)j++;if(j)tr.splice(0,j)}
+ if(time>=MAXTIME)stop();
+}
+function context(id){let c=by(id),g=c.getContext('2d');g.clearRect(0,0,c.width,c.height);g.textBaseline='middle';return g}
+function ln(g,a,b,col,w=1){g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.strokeStyle=col;g.lineWidth=w;g.stroke()}
+function circ(g,p,r,fill,stroke){g.beginPath();g.arc(p[0],p[1],r,0,Math.PI*2);if(fill){g.fillStyle=fill;g.fill()}if(stroke){g.strokeStyle=stroke;g.lineWidth=1.6;g.stroke()}}
+function txt(g,t,x,y,align='center',size=12,col='#35444b'){g.textAlign=align;g.font=size+'px system-ui,sans-serif';g.fillStyle=col;g.fillText(t,x,y)}
+function arrow(g,a,b,col){let dx=b[0]-a[0],dy=b[1]-a[1],d=Math.hypot(dx,dy);if(d<1)return;let u=[dx/d,dy/d],p=[a[0]+dx*.72,a[1]+dy*.72];let left=[p[0]-7*u[0]-3*u[1],p[1]-7*u[1]+3*u[0]],right=[p[0]-7*u[0]+3*u[1],p[1]-7*u[1]-3*u[0]];g.beginPath();g.moveTo(...p);g.lineTo(...left);g.lineTo(...right);g.closePath();g.fillStyle=col;g.fill()}
+function drawFeed(){let g=context('ffgraph'),sizes=[2,4,3,1],P=sizes.map((n,l)=>Array.from({length:n},(_,i)=>[50+l*125,56+(i+1)*320/(n+1)]));
+ for(let l=0;l<3;l++)for(let a of P[l])for(let b of P[l+1]){ln(g,a,b,'#7893a0',1.1);arrow(g,a,b,'#7893a0')}
+ P.forEach((row,l)=>{txt(g,['Input','Hidden 1','Hidden 2','Output'][l],50+l*125,24);row.forEach((p,i)=>{circ(g,p,17,'#e8f0f3','#37637a');txt(g,String(i+1),p[0],p[1], 'center',11)})});txt(g,'Directed acyclic computational graph',240,410,'center',13);txt(g,'23 edges · 10 units · 4 layers',240,432,'center',12)}
+function project(v){let az=+by('spAz').value*Math.PI/180,el=+by('spEl').value*Math.PI/180,x=v[0]*Math.cos(az)-v[1]*Math.sin(az),y=v[0]*Math.sin(az)+v[1]*Math.cos(az),z=v[2];return [240+185*x,216-185*(z*Math.cos(el)-y*Math.sin(el)),z*Math.sin(el)+y*Math.cos(el)]}
+function drawSpatial(){let g=context('spatial3d'),mode=by('spEdges').value;screen=G.positions.map(project);let E=mode==='all'?G.edges:mode==='focus'?G.edges.filter(e=>e.from===sel||e.to===sel):[];
+ // depth ordering and opacity preserve an unobstructed view of the spatial graph
+ E.slice().sort((a,b)=>(screen[a.from][2]+screen[a.to][2])-(screen[b.from][2]+screen[b.to][2])).forEach(e=>{let a=screen[e.from],b=screen[e.to],focus=e.from===sel||e.to===sel,col=focus?(G.inh[e.from]?'#ac6337bb':'#285f83a0'):'#79929c30';ln(g,a,b,col,focus?1.5:.7);if(focus)arrow(g,a,b,col)});
+ for(const f of flights){if(f.start>time||f.end<time)continue;let a=screen[f.e.from],b=screen[f.e.to],q=(time-f.start)/(f.end-f.start),p=[a[0]+q*(b[0]-a[0]),a[1]+q*(b[1]-a[1])],c=G.inh[f.e.from]?'#c06837':'#1492ad';ln(g,a,b,c+'69',1.3);circ(g,p,2.3,c)}
+ let order=Array.from({length:N},(_,i)=>i).sort((a,b)=>screen[a][2]-screen[b][2]);
+ for(let i of order){let p=screen[i],r=2.4+Math.sqrt(ks[i])*.65,active=time-lastSpike[i]<.09;circ(g,p,r,active?'#e6b64b':G.inh[i]?'#b9704a':'#3c7798',i===sel?'#225b40':active?'#a77a24':'#ffffffa0');if(i===sel)circ(g,p,r+5,null,'#225b40')}
+ txt(g,'Selected neuron '+(sel+1)+' · out-degree '+ks[sel],240,418,'center',13,'#225b40');txt(g,'3D projection · drag to rotate',240,436,'center',11);
+}
+function drawDegree(){let g=context('spDegree'),x=58,y=17,w=400,h=194;let xx=k=>x+w*Math.log(k/KMIN)/Math.log(KMAX/KMIN), yy=p=>y+h*(1-Math.log10(Math.max(p,.001)/.001)/3);
+ for(let v of [1,.1,.01,.001]){ln(g,[x,yy(v)],[x+w,yy(v)],'#e0e5e7');txt(g,v===1?'1':v.toFixed(v===.1?1:v===.01?2:3),x-7,yy(v),'right',10)}
+ for(let k of [2,4,10,20,40])txt(g,String(k),xx(k),y+h+14,'center',11);
+ let a=[],b=[];for(let k=KMIN;k<=KMAX;k++){let p=ks.filter(d=>d>=k).length/N,q=probs.slice(k-KMIN).reduce((s,v)=>s+v,0)/sum;a.push([xx(k),yy(q)]);if(p>0)b.push([xx(k),yy(p)])}
+ for(let j=1;j<a.length;j++)ln(g,a[j-1],a[j],'#9ca8ad',1.8);for(let j=1;j<b.length;j++)ln(g,b[j-1],b[j],'#23658d',1.7);b.forEach(p=>circ(g,p,1.7,'#23658d'));txt(g,'Outgoing degree k (log scale)',x+w/2,242,'center',11);
+}
+function axesTime(g,x,y,w,h,start,end){for(let n=0;n<=3;n++){let p=n/3;ln(g,[x+p*w,y],[x+p*w,y+h],'#e3e8e9');txt(g,(start+(end-start)*p).toFixed(1),x+p*w,y+h+13,'center',11)}}
+function drawRaster(){let g=context('spRaster'),x=47,y=13,w=411,h=198,start=Math.max(0,time-WINDOW),end=Math.max(start+WINDOW,time);axesTime(g,x,y,w,h,start,end);let xx=t=>x+(t-start)/(end-start)*w,yy=i=>y+h*(1-i/(N-1));let q=yy(sel);g.fillStyle='#d6ede3';g.fillRect(x,q-2,w,4);for(const s of spikes)if(s.t>=start&&s.t<=end)circ(g,[xx(s.t),yy(s.i)],1.65,s.i===sel?'#24745b':G.inh[s.i]?'#b35f31':'#23658d');txt(g,'192',x-6,y,'right',11);txt(g,'1',x-6,y+h,'right',11);txt(g,'Simulation time',x+w/2,241,'center',11)}
+function drawTrace(){let g=context('spTrace'),x=59,y=13,w=908,h=115,start=Math.max(0,time-WINDOW),end=Math.max(start+WINDOW,time),tr=trace[sel],xx=t=>x+(t-start)/(end-start)*w;
+ let ymin=Math.min(-.35,...tr.filter(e=>e.t>=start-.3).map(e=>e.x)),ymax=1.05,yy=v=>y+h*(ymax-v)/(ymax-ymin);
+ for(let v of [0,1]){ln(g,[x,yy(v)],[x+w,yy(v)],v===1?'#b35f3169':'#cbd4d6');txt(g,String(v),x-7,yy(v),'right',11)}
+ let points=tr.filter(e=>e.t<=time),idx=0;while(idx+1<points.length&&points[idx+1].t<=start)idx++;
+ let prev=points[idx]||{t:0,x:0,n:0},t0=Math.max(start,prev.t),n0=prev.n;let countMax=Math.max(n0+1,counts[sel]),cy=151,ch=50,yc=n=>cy+ch*(1-(n-n0)/(countMax-n0));
+ function decay(a,b,ev){if(b<a)return;let t=a,v=ev.x*Math.exp(-(t-ev.t)/TAU);g.beginPath();g.moveTo(xx(t),yy(v));let steps=Math.max(1,Math.ceil((b-a)/.015));for(let m=1;m<=steps;m++){let t=a+(b-a)*m/steps;g.lineTo(xx(t),yy(ev.x*Math.exp(-(t-ev.t)/TAU)))}g.lineWidth=1.8;g.strokeStyle='#23658d';g.stroke()}
+ ln(g,[x,cy],[x+w,cy],'#e3e8e9');ln(g,[x,cy+ch],[x+w,cy+ch],'#e3e8e9');txt(g,String(countMax),x-7,cy,'right',11);txt(g,String(n0),x-7,cy+ch,'right',11);
+ for(let ev of points.slice(idx+1)){if(ev.t<start)continue;decay(t0,ev.t,prev);let before=prev.x*Math.exp(-(ev.t-prev.t)/TAU);ln(g,[xx(ev.t),yy(before)],[xx(ev.t),yy(ev.x)],'#23658d',1.8);ln(g,[xx(t0),yc(prev.n)],[xx(ev.t),yc(prev.n)],'#24745b',1.9);if(ev.n!==prev.n){ln(g,[xx(ev.t),yc(prev.n)],[xx(ev.t),yc(ev.n)],'#24745b',1.9);circ(g,[xx(ev.t),yc(ev.n)],2.2,'#24745b')}prev=ev;t0=ev.t}
+ if(time>=t0){decay(t0,time,prev);ln(g,[xx(t0),yc(prev.n)],[xx(time),yc(prev.n)],'#24745b',1.9)}
+ txt(g,'State',x+6,23,'left',11);txt(g,'Count N(t)',x+6,cy+9,'left',11,'#24745b');for(let k=0;k<=3;k++)txt(g,(start+(end-start)*k/3).toFixed(1),x+w*k/3,218,'center',11);txt(g,'Simulation time',x+w/2,235,'center',11)
+}
+function report(){by('spStats').textContent=N+' neurons · '+G.edges.length+' directed edges · median out-degree '+ks.slice().sort((a,b)=>a-b)[N/2]+' · maximum '+Math.max(...ks)+' | t = '+time.toFixed(2)+' · spikes '+totalSpikes+' · selected '+(sel+1)+' (in '+G.indeg[sel]+', out '+ks[sel]+', '+(G.inh[sel]?'inhibitory':'excitatory')+'), count '+counts[sel]}
+function render(){drawSpatial();drawRaster();drawTrace();report()}
+function stop(){running=false;if(raf)cancelAnimationFrame(raf);raf=0;by('spRun').textContent=time>=MAXTIME?'Reset to continue':'Start simulation';by('spRun').disabled=time>=MAXTIME}
+function tick(w){if(!running)return;if(lastWall){advance(Math.min(.06,(w-lastWall)/1000)*(+by('spSpeed').value))}lastWall=w;if(w-lastDraw>=33||!running){render();lastDraw=w}if(running)raf=requestAnimationFrame(tick)}
+function select(i){sel=clamp(Math.round(i),0,N-1);by('spNeuron').value=sel+1;render()}
+function start(){if(running){stop();render();return}if(time>=MAXTIME)return;running=true;lastWall=0;lastDraw=0;by('spRun').textContent='Pause simulation';raf=requestAnimationFrame(tick)}
+by('spRun').onclick=start;by('spStep').onclick=()=>{stop();advance(.1);render()};
+by('spStim').onclick=()=>{if(time<MAXTIME){deliver(sel,time,1.1);render()}};
+by('spReset').onclick=()=>{stop();resetDynamics();by('spRun').disabled=false;by('spRun').textContent='Start simulation';render()};
+by('spNeuron').onchange=()=>{if(Number.isFinite(+by('spNeuron').value))select(+by('spNeuron').value-1)};
+for(let k of ['spAz','spEl','spEdges'])by(k).oninput=drawSpatial;
+const cv=by('spatial3d');
+cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,az:+by('spAz').value,el:+by('spEl').value,moved:false};cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(!drag)return;let dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.hypot(dx,dy)>4)drag.moved=true;if(!drag.moved)return;by('spAz').value=(((drag.az+dx*.65+180)%360+360)%360)-180;by('spEl').value=clamp(drag.el-dy*.55,-80,80);drawSpatial()});
+cv.addEventListener('pointerup',e=>{if(drag&&!drag.moved){let r=cv.getBoundingClientRect(),x=(e.clientX-r.left)*cv.width/r.width,y=(e.clientY-r.top)*cv.height/r.height,best=-1,d=15;screen.forEach((p,i)=>{let q=Math.hypot(x-p[0],y-p[1]);if(q<d){d=q;best=i}});if(best>=0)select(best)}drag=null});
+cv.addEventListener('pointercancel',()=>{drag=null});cv.addEventListener('keydown',e=>{let az=+by('spAz').value,el=+by('spEl').value;if(e.key==='ArrowLeft')az-=8;else if(e.key==='ArrowRight')az+=8;else if(e.key==='ArrowUp')el+=8;else if(e.key==='ArrowDown')el-=8;else return;e.preventDefault();by('spAz').value=clamp(az,-180,180);by('spEl').value=clamp(el,-80,80);drawSpatial()});
+resetDynamics();advance(1.5);by('spNeuron').value=sel+1;drawFeed();drawDegree();render();
+// Standalone deterministic numerical checks are injected by the installer test harness.
+})();
+
 </script></body></html>
