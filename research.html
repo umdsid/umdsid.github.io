@@ -307,15 +307,48 @@ body>.topbar>.brand{margin:0;padding:0;border:none}
 .topic p{margin:0}
 .essay .example{border-left:3px solid #a46b2b;padding:5px 0 5px 1em}
 @media(max-width:720px){body>main{display:flex;flex-direction:column}body>main>.editorial-content{width:100%}body nav.editorial-menu{border-top:1px solid #ddd;width:100%;gap:10px}body>main,body>.topbar{width:calc(100% - 34px)}}
-</style></head>
+</style><style id="research-essay-v5">
+.essay{max-width:75ch;line-height:1.72;font-size:1.07rem}
+.essay h1{font-weight:700;margin:.6em 0 .7em}
+.essay h2{font-weight:650;font-size:1.42rem;margin:1.6em 0 .6em;line-height:1.22}
+.essay h3{font-size:1.15rem;line-height:1.35;margin:1em 0 .3em}
+.essay p{margin:0 0 1.05em}
+.essay .research-theme{border-top:1px solid #9aadb1;padding:22px 0 26px;margin:24px 0 0}
+.essay .research-theme h2{font-size:clamp(1.45rem,3vw,1.78rem);margin:.25em 0 .65em;line-height:1.22}
+.essay .research-theme .topic{border-top:1px solid #d9e1e2;margin:16px 0 0;padding:12px 0 0}
+.essay .topic h3 a{text-decoration:none;font-weight:650}
+.essay .topic h3 a:hover{text-decoration:underline}
+.essay .topic p{margin:0;line-height:1.6}
+.essay .topic-nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0 0 12px;font: 500 .88rem/1.6 system-ui,sans-serif}
+.essay .scientific-figure{margin:1.65em 0 1.8em;padding:0;width:100%}
+.essay .scientific-figure>a{display:block;background:#fff;border:1px solid #dce1e1}
+.essay .scientific-figure img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.essay .scientific-figure figcaption{font:.86rem/1.55 system-ui,sans-serif;color:#3c4b52;margin:10px 0 0}
+.essay .figure-open{font-size:.8rem;white-space:normal}
+.essay .formula{margin:1em 0;padding:.85em 1em;background:#f3f6f5;border-left:3px solid #315d6d;font-size:1.1em;font-family:Georgia,serif;line-height:1.9;overflow-wrap:anywhere}
+.essay .cite{color:#2d5b70;font-size:.9em;white-space:normal}
+.essay .essay-references{border-top:1px solid #a0afb4;margin:2.6em 0 1em}
+.essay .essay-references ol{padding-left:1.3em;font-size:.89rem;line-height:1.6}
+.essay .essay-references li{margin:.62em 0;scroll-margin-top:16px}
+.essay .article-links{padding:12px 14px;background:#f3f6f5;border:1px solid #d9e1e2;font:.9rem/1.75 system-ui,sans-serif}
+.essay .article-links a{display:inline-block;margin-right:14px}
+.essay .data-table{width:100%;border-collapse:collapse;font-size:.92em;line-height:1.4;margin:1em 0}
+.essay .data-table td,.essay .data-table th{text-align:left;padding:.55em .45em;border-bottom:1px solid #d7dfe0;vertical-align:top}
+.essay .data-table th{font-weight:650;color:#284653}
+.essay .table-scroll{overflow-x:auto}
+.essay .subtle{font:.88rem/1.6 system-ui,sans-serif;color:#415661}
+@media(max-width:720px){.essay{padding-top:18px;font-size:1rem}.essay h2{font-size:1.3rem}.essay .scientific-figure figcaption{font-size:.8rem}.essay .data-table{min-width:310px}.essay .article-links a{margin-right:9px}}
+</style>
+</head>
 <body><header class="topbar" id="top"><a class="brand" href="index.html">Siddharth Sharma<span class="hindi-name" lang="hi">सिद्धार्थ शर्मा</span></a></header>
 <main><div class="editorial-content">
-<section class="essay" id="vision"><p class="kicker">Research</p><h1>How do neurons process information and regulate organs?</h1>
-<p>A neuron receives many inputs and produces a sequence of spikes. I want to understand what computation it performs, how the collective activity of a network carries that computation forward, and how another biological system uses the result.</p>
-<p>In the brain, I ask which features of a population’s activity distinguish one stimulus from another. In the kidney, I ask how a change in neural activity reaches particular vessels and nephrons and helps regulate filtration. Spatial genomics adds a question that anatomy alone leaves open. Which cells are equipped to respond?</p><div id="research"><section class="topic" id="avalanche"><h2><a href="avalanche.html">How neural populations process information →</a></h2><p>When the same input reaches a network twice, what survives the variability of individual spikes? I use whole-brain calcium imaging, avalanche geometry and Jiang-type simulations to study how activity spreads and what a downstream neuron could read out.</p></section>
-<section class="topic" id="physiology"><h2><a href="physiology.html">Neural control of kidney function →</a></h2><p>How can a distributed network of nerves help stabilize filtration across many nephrons? I combine three-dimensional kidney anatomy with simulations of neural activity, vascular flow and nephron feedback. A comparison with brain networks asks what heavy-tailed connectivity means in each system.</p></section>
-<section class="topic" id="sutra"><h2><a href="sutra.html">Spatial genomics and tissue organization →</a></h2><p>Two cells with similar expression profiles may occupy very different neighborhoods. SUTRA follows the organization of cells into larger tissue structures in brain and kidney, preserving the identity of each contributing cell.</p></section>
-<section class="topic" id="hnscc"><h2><a href="hnscc.html">The geometry of the tumor–stroma interface →</a></h2><p>In head and neck squamous cell carcinoma, I ask whether local gene expression helps explain where a tumor boundary is smooth or irregular, and at which spatial scales.</p></section>
-<section class="topic" id="inverse"><h2><a href="inverse.html">Inferring dynamics from incomplete observations →</a></h2><p>How much of a network’s direction of influence can we recover once the order of observations is lost? I use kinetic Ising models and nonequilibrium statistical mechanics to study that limit.</p></section>
-</div></section><footer><span>Siddharth Sharma · Mathematical Biology</span><a href="#top">Back to top ↑</a></footer>
+<section class="essay" id="vision"><h1>Research</h1>
+<p>My research asks how living systems organize information, how they compute with it and how their organization can be inferred from measurements. I use statistical mechanics, stochastic processes, applied mathematics and physics-informed machine learning to connect cellular and molecular observations to collective function.</p>
+<nav class="topic-nav" aria-label="Research themes"><a href="#neural-computation">Neuroscience and physiology</a><a href="#spatial-organization">Spatial genomics</a><a href="#nonequilibrium-inference">Nonequilibrium inference</a></nav>
+<div id="research">
+<section class="research-theme" id="neural-computation"><h2>How do neurons process information and regulate organs?</h2>
+<p>Biological neurons must perform computations with locally available signals, heterogeneous connectivity, delays and limited resources. We still lack a general engineering account of how such networks achieve reliable function and adapt to disturbances. I study this problem through neural population dynamics and the measurable consequences of neural regulation in organs.</p><section class="topic" id="avalanche"><h3><a href="avalanche.html">Neural computation and collective dynamics →</a></h3><p>I investigate how neural populations represent and transfer information through their collective activity. My work combines experimental population recordings, avalanche geometry and Jiang-type stochastic simulations, with an interest in heavy-tailed behavior and the role of local adaptive dynamics.</p></section><section class="topic" id="physiology"><h3><a href="physiology.html">Neural architecture, computation and physiological control →</a></h3><p>Organs supply observable consequences of computation: filtration, flow, pressure, transport and homeostasis. I study the distribution of neural access in the brain and kidney and develop coupled neural, vascular and nephron simulations to investigate the principles of distributed physiological regulation.</p></section></section><section class="research-theme" id="spatial-organization"><h2>How does molecular information organize biological tissues?</h2>
+<p>A cell’s gene expression acquires biological meaning in the context of its neighbors, its physical interfaces and the structures to which it belongs. I develop methods that follow these relationships across scales and investigate how tissue organization changes with disease.</p><section class="topic" id="sutra"><h3><a href="sutra.html">SUTRA and multiscale spatial genomics →</a></h3><p>SUTRA reconstructs tissue organization from measured cells through successive levels of spatial and molecular relationships. Its physical representation begins at the finest supported resolution and can incorporate additional modalities, including volumetric anatomy, as observations become available.</p></section><section class="topic" id="hnscc"><h3><a href="hnscc.html">Statistical field theory of cancer organization →</a></h3><p>I study whether local molecular fields constrain the morphology and fluctuations of the tumor–stroma interface in head and neck squamous cell carcinoma, using inverse statistical mechanics and spatially resolved observations.</p></section></section><section class="research-theme" id="nonequilibrium-inference"><h2>How can we infer the dynamics of systems far from equilibrium?</h2>
+<p>Living systems continually exchange matter and energy with their surroundings. Their statistical organization can conceal directed dynamics when observations are incomplete. I study the mathematical conditions under which those dynamics become identifiable and how probability currents, memory and response can be quantified at different scales.</p><section class="topic" id="inverse"><h3><a href="inverse.html">Inverse problems and irreversible currents →</a></h3><p>My work on inverse kinetic Ising systems and nonequilibrium transport asks which network interactions and time-asymmetric properties can be recovered from partial or time-disordered observations. These questions also guide the physical constraints and validation of learning algorithms.</p></section></section></div></section>
+<footer><span>Siddharth Sharma · Mathematical Biology</span><a href="#top">Back to top ↑</a></footer>
 </div><nav class="editorial-menu" aria-label="Primary navigation"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="software.html">Software</a><a href="background.html">Background</a><a href="mathematics.html">Beyond Biophysics</a><a href="CV_2026.pdf">CV ↗</a><a href="genealogy.html">Mathematical Genealogy</a></nav></main></body></html>
