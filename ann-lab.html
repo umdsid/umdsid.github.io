@@ -120,6 +120,29 @@ footer{padding-top:17px;padding-bottom:18px;margin-top:0;font:12px system-ui,san
 .tex-equation{display:block;width:auto;max-width:100%;height:auto;flex-shrink:0;object-fit:contain;margin:auto}
 .eq-accessible{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;padding:0!important;margin:0!important}
 </style>
+<style>
+/* Comparison: compact linked computation and spatial dynamics */
+.neural-toolbar .comparison-clock{font:12px/1.45 system-ui,sans-serif;color:var(--muted);margin:8px 0 0}
+.neural-toolbar #spRun{min-width:102px}
+.neural-toolbar .controls label:last-child{margin-left:auto}
+.ff-live{min-width:0}
+.ff-live h3{margin-bottom:4px}
+.ff-live .ff-sub{margin:0 0 9px;font:12px/1.4 system-ui,sans-serif;color:var(--muted)}
+.ff-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:8px 0 10px}
+.ff-metrics div{padding:7px 6px;border:1px solid #e2e8ed;border-radius:5px;background:#f7f9fa;min-width:0}
+.ff-metrics span{display:block;font:10px/1.3 system-ui,sans-serif;color:#607184;margin-bottom:3px}
+.ff-metrics b{font:600 15px/1.2 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ff-sample{display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px 10px;font:12px/1.5 system-ui,sans-serif;color:#506678;padding:8px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.ff-sample b{color:#283f54;font-weight:600}
+.ff-status{min-height:34px;font:11px/1.45 system-ui,sans-serif;color:#526779;margin:8px 0}
+.ff-live .controls button{font-size:12px;padding:6px 9px;min-height:30px}
+.ff-live .graph-legend{margin:6px 0 9px}
+.ff-live .graph-legend i{display:inline-block;border-radius:50%;flex:none}
+.ff-live small{margin-top:9px}
+@media(max-width:1050px){.ff-metrics b{font-size:14px}.ff-metrics span{font-size:10px}}
+@media(max-width:750px){.neural-toolbar .controls label:last-child{margin-left:0}.neural-side{grid-template-columns:1fr}.ff-metrics b{font-size:16px}}
+
+</style>
 </head><body>
 <header><a href="index.html"><strong>Siddharth Sharma</strong></a><nav aria-label="Primary navigation"><a href="research.html">Research</a><a href="avalanche.html">Collective dynamics</a><a href="physiology.html">Physiological control</a></nav></header>
 <main>
@@ -152,10 +175,16 @@ footer{padding-top:17px;padding-bottom:18px;margin-top:0;font:12px system-ui,san
 </div></div></div></details></section>
 
 <section id="spatial-networks" aria-labelledby="spatial-title" class="workspace">
-<div class="workspace-head"><div><h2>Recurrent spatial neural dynamics</h2><p>Compare the feedforward classifier with a directed, spatially embedded spiking population. Signals propagate with delays and can return through recurrent paths.</p></div></div><div class="neural-toolbar" aria-label="Neural simulation controls"><div class="controls"><button class="primary" id="spRun">Start simulation</button><button id="spStep">Advance 0.10</button><button id="spStim">Stimulate neuron</button><button id="spReset">Reset activity</button><label>Neuron <input id="spNeuron" type="number" min="1" max="192" step="1" value="1" style="width:65px"></label><label>View <select id="spEdges"><option value="all" selected>All connections</option><option value="focus">Selected neighborhood</option><option value="activity">Signals in transit</option><option value="nodes">Nodes only</option></select></label><label>Speed <select id="spSpeed"><option value=".35" selected>0.35×</option><option value="1">1×</option><option value="2">2×</option></select></label></div>
+<div class="workspace-head"><div><h2 id="spatial-title">Recurrent spatial neural dynamics</h2><p>Compare the feedforward classifier with a directed, spatially embedded spiking population. Signals propagate with delays and can return through recurrent paths.</p></div></div><div class="neural-toolbar" aria-label="Neural simulation controls"><div class="controls"><button class="primary" id="spRun">Play both</button><button id="spStep">Neural step 0.10</button><button id="spStim">Stimulate neuron</button><button id="spReset">Reset activity</button><label>Neuron <input id="spNeuron" type="number" min="1" max="192" step="1" value="1" style="width:65px"></label><label>View <select id="spEdges"><option value="all" selected>All connections</option><option value="focus">Selected neighborhood</option><option value="activity">Signals in transit</option><option value="nodes">Nodes only</option></select></label><label>Neural speed <select id="spSpeed"><option value=".35" selected>0.35×</option><option value="1">1×</option><option value="2">2×</option></select></label></div><p class="comparison-clock">One playback control, two distinct clocks: algorithmic stages for the classifier and simulated time for the recurrent network.</p>
 </div><div class="neural-stats"><div><span>Neurons</span><b id="spMetricN">192</b></div><div><span>Directed connections</span><b id="spMetricE">1064</b></div><div><span>Simulation time</span><b id="spMetricT">—</b></div><div><span>Recorded spikes</span><b id="spMetricS">—</b></div></div><p id="spStats" class="sr-only" role="status" aria-live="off"></p>
 <div class="neural-stage"><div><section class="panel"><h3>Spatial network</h3><canvas id="spatial3d" width="640" height="510" tabindex="0" aria-label="Rotatable three dimensional directed recurrent network. Select a node by clicking or use the neuron selector below."></canvas><small><span class="graph-legend"><span><i class="leg-exc"></i>Excitatory</span><span><i class="leg-inh"></i>Inhibitory</span><span><i class="leg-active"></i>Spike</span><span><i class="leg-focus"></i>Selected neuron</span></span>Drag to rotate. Node size reflects out-degree; traveling particles represent delayed signals.</small></section>
-<details class="detail-sheet neural-settings"><summary>View settings</summary><div class="settings-inner"><div class="controls"><label>Azimuth <input id="spAz" type="range" min="-180" max="180" value="-32"></label><label>Elevation <input id="spEl" type="range" min="-80" max="80" value="22"></label><label>Camera zoom <input id="spZoom" type="range" min=".7" max="1.08" step=".01" value="1"></label><label>Node scale <input id="spNodeScale" type="range" min=".5" max="1.6" step=".05" value="1.05"></label><label>Edge visibility <input id="spOpacity" type="range" min=".05" max="1" step=".05" value=".65"></label><button id="spViewReset">Reset view</button></div></div></details></div><div class="neural-side"><section class="panel"><h3>Feedforward classifier</h3><canvas id="ffgraph" width="380" height="280" aria-label="Two inputs, four first hidden units, three second hidden units and one output arranged in directed layers"></canvas><small>10 units · 23 directed edges. Fixed layers, no recurrent cycles.</small></section>
+<details class="detail-sheet neural-settings"><summary>View settings</summary><div class="settings-inner"><div class="controls"><label>Azimuth <input id="spAz" type="range" min="-180" max="180" value="-32"></label><label>Elevation <input id="spEl" type="range" min="-80" max="80" value="22"></label><label>Camera zoom <input id="spZoom" type="range" min=".7" max="1.08" step=".01" value="1"></label><label>Node scale <input id="spNodeScale" type="range" min=".5" max="1.6" step=".05" value="1.05"></label><label>Edge visibility <input id="spOpacity" type="range" min=".05" max="1" step=".05" value=".65"></label><button id="spViewReset">Reset view</button></div></div></details></div><div class="neural-side"><section class="panel ff-live"><h3>Feedforward classifier</h3><p class="ff-sub">2–4–3–1 architecture · 31 trainable parameters</p>
+<div class="ff-metrics"><div><span>Updates</span><b id="ffEpoch">0</b></div><div><span>Training loss</span><b id="ffLoss">—</b></div><div><span>Test accuracy</span><b id="ffAccuracy">—</b></div></div>
+<canvas id="ffgraph" width="380" height="280" aria-label="Live classifier with forward activations, reverse derivative contributions and weight updates."></canvas>
+<div class="graph-legend"><span><i style="background:#208366"></i>Forward</span><span><i style="background:#79519a"></i>Backward</span><span><i style="background:#427d9d"></i>Positive weight</span><span><i style="background:#bf825e"></i>Negative weight</span></div>
+<div class="ff-sample"><span>Input (<b id="ffInput">—</b>)</span><span>Target <b id="ffTarget">—</b></span><span>p(class 1) <b id="ffPrediction">—</b></span></div>
+<p class="ff-status" id="ffState">Paused</p><div class="controls"><button id="ffUpdate">One ANN update</button><button id="ffReset">Reset ANN</button></div>
+<small>Actual activations and derivatives for the selected sample; every update uses the entire training batch. Moving markers represent numerical contributions, not physical impulse transmission.</small></section>
 <section class="panel"><h3 class="neuron-heading">Neuron <strong id="spSelID">—</strong><span id="spSelType">—</span></h3><div class="neuron-readout"><div><span>Out-degree</span><b id="spSelOut">—</b></div><div><span>In-degree</span><b id="spSelIn">—</b></div><div><span>Spike count</span><b id="spSelCount">—</b></div><div><span>Current state</span><b id="spSelState">—</b></div></div></section></div></div><section class="panel diagnostics"><div class="diagnostic-head"><h3>Network diagnostics</h3><div class="diagnostic-nav" aria-label="Diagnostic plot"><button data-view="raster" aria-pressed="true">Spike raster</button><button data-view="degree" aria-pressed="false">Degree distribution</button><button data-view="trajectory" aria-pressed="false">Neuron trajectory</button></div></div><section data-diag="raster"><h3 class="sr-only">Population spike history</h3><canvas id="spRaster" width="480" height="252" aria-label="Raster of spikes produced by the event-driven model"></canvas><small>Time runs horizontally; every dot is a simulated firing event. The horizontal green band marks the selected neuron.</small></section>
 <section data-diag="degree"><h3 class="sr-only">Distribution of outgoing connections</h3><canvas id="spDegree" width="480" height="252" aria-label="Logarithmic complementary cumulative degree distribution, empirical and prescribed"></canvas><small>Observed survival function <math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Pr</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>K</mi><mo>≥</mo><mi>k</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\Pr(K\ge k)</annotation></semantics></math> for this realization (blue), compared with the discrete truncated power-law sampling law (gray). This is an imposed topology, not a fit to experimental data.</small></section>
 <div data-diag="trajectory"><h3 class="sr-only">A single càdlàg neural trajectory</h3><canvas id="spTrace" width="990" height="240" aria-label="Selected neuron state decaying between actual jumps, plus its right-continuous counting process"></canvas><small>Upper trace: the selected neuron's leaky state, with threshold-triggered resets. Lower trace: its integer-valued spike-counting process, drawn with right-continuous steps. Both come from the same simulation.</small></div>
@@ -239,6 +268,21 @@ $('run').onclick=start;$('step').onclick=()=>{pause();update();render(true)};$('
 $('speed').onchange=()=>{if(running){pause();start()}};$('lr').oninput=()=>{$('rate').textContent=(+$('lr').value).toFixed(2)};$('edge').onchange=()=>{drawNet();drawDetails()};$('scope').onchange=drawDetails;$('jac').onchange=drawJac;$('zoom').onchange=()=>drawSurface(true);$('angle').oninput=$('elev').oninput=()=>drawSurface(false);
 function setSel(x,y){sel=[Math.max(-1,Math.min(1,x)),Math.max(-1,Math.min(1,y))];$('x1').value=sel[0];$('x2').value=sel[1];verifyMsg='';render(true)}
 $('x1').oninput=$('x2').oninput=()=>setSel(+$('x1').value,+$('x2').value);$('field').onclick=e=>{let r=e.target.getBoundingClientRect(),px=(e.clientX-r.left)*480/r.width,py=(e.clientY-r.top)*364/r.height;let {x,y,w,h}=fieldBox;if(px>=x&&px<=x+w&&py>=y&&py<=y+h)setSel(2*(px-x)/w-1,1-2*(py-y)/h)};$('check').onclick=()=>{pause();let {abs,rel,je}=derivativeCheck();verifyMsg='Central difference h = 10⁻⁵ | max parameter error '+abs.toExponential(2)+' | relative L2 error '+rel.toExponential(2)+' | max input Jacobian error '+je.toExponential(2);render(false)};
+
+// The side-by-side comparison reads and updates this same trained classifier.
+const classifierComparison={
+ sizes:sizes.slice(),
+ index:wi,
+ snapshot(){
+   const target=+(sel[0]*sel[1]>0),f=diff(theta,sel,target);
+   return {input:sel.slice(),target,weights:theta.slice(),activations:f.A.map(a=>a.slice()),deltas:f.D.map(a=>a.slice()),
+           loss:cur.loss,accuracy:held.acc,epoch,stopped:stop,step:last?last.step:null};
+ },
+ apply(){update()},
+ reset(){init()},
+ sync(){render(true)}
+};
+
 init();
 function animate(){if(running&&phase>=0&&phase<4)drawNet();requestAnimationFrame(animate)}
 requestAnimationFrame(animate);
@@ -293,14 +337,71 @@ function ln(g,a,b,col,w=1){g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1])
 function circ(g,p,r,fill,stroke){g.beginPath();g.arc(p[0],p[1],r,0,Math.PI*2);if(fill){g.fillStyle=fill;g.fill()}if(stroke){g.strokeStyle=stroke;g.lineWidth=1.6;g.stroke()}}
 function txt(g,t,x,y,align='center',size=12,col='#35444b'){g.textAlign=align;g.font=size+'px system-ui,sans-serif';g.fillStyle=col;g.fillText(t,x,y)}
 function arrow(g,a,b,col){let dx=b[0]-a[0],dy=b[1]-a[1],d=Math.hypot(dx,dy);if(d<1)return;let u=[dx/d,dy/d],p=[a[0]+dx*.72,a[1]+dy*.72];let left=[p[0]-7*u[0]-3*u[1],p[1]-7*u[1]+3*u[0]],right=[p[0]-7*u[0]+3*u[1],p[1]-7*u[1]-3*u[0]];g.beginPath();g.moveTo(...p);g.lineTo(...left);g.lineTo(...right);g.closePath();g.fillStyle=col;g.fill()}
-function drawFeed(){
- const g=context('ffgraph'),W=380,H=280;
- g.fillStyle='#f7f9fa';g.fillRect(0,0,W,H);
- const sz=[2,4,3,1],P=sz.map((n,l)=>Array.from({length:n},(_,i)=>[40+l*100,30+(i+1)*198/(n+1)]));
- for(let l=0;l<3;l++)for(let a of P[l])for(let b of P[l+1]){ln(g,a,b,'#6e8a9c9c',1.35);arrow(g,a,b,'#698695')}
- P.forEach((row,l)=>{txt(g,['Input','Hidden 1','Hidden 2','Output'][l],40+l*100,17,'center',12);row.forEach((p,i)=>{circ(g,p,15,'#e7eff3','#4c7184');txt(g,l===0?'x'+(i+1):l===3?'p':String(i+1),p[0],p[1],'center',12)})});
- txt(g,'Directed, acyclic computation',190,260,'center',12,'#55666e');
+const FF_STAGES=['Forward · input → hidden 1','Forward · hidden 1 → hidden 2','Forward · hidden 2 → output','Backward · output error','Backward · hidden layer 2','Backward · hidden layer 1','Update · full-batch gradient descent'];
+const FF_DURATION=[.54,.54,.54,.54,.54,.54,.78];
+const FF_POS=classifierComparison.sizes.map((n,l)=>Array.from({length:n},(_,i)=>[40+l*100,40+(i+1)*177/(n+1)]));
+let ffFrame=classifierComparison.snapshot(),ffPhase=-1,ffElapsed=0,ffDirty=false;
+function ffCapture(){ffFrame=classifierComparison.snapshot()}
+function ffResetCycle(){ffCapture();ffPhase=-1;ffElapsed=0}
+function ffApply(){
+  if(ffFrame.stopped)return;
+  classifierComparison.apply();
+  ffDirty=true;
+  ffCapture();
 }
+function ffAdvance(dt){
+  if(ffPhase<0){ffPhase=0;ffElapsed=0;ffCapture()}
+  ffElapsed+=dt;
+  while(ffElapsed>=FF_DURATION[ffPhase]){
+    ffElapsed-=FF_DURATION[ffPhase];
+    // After convergence, evaluate only; never manufacture derivative updates.
+    if(ffPhase===6||(ffFrame.stopped&&ffPhase===2)){ffPhase=0;ffCapture()}
+    else{ffPhase++;if(ffPhase===6)ffApply()}
+  }
+}
+function ffNumber(x){return Number.isFinite(x)?x.toFixed(3):'—'}
+function drawFeed(){
+ const g=context('ffgraph'),W=380,H=280,f=ffFrame;
+ g.fillStyle='#f7f9fa';g.fillRect(0,0,W,H);
+ const P=FF_POS,layer=ffPhase>=0&&ffPhase<3?ffPhase:ffPhase>=3&&ffPhase<6?5-ffPhase:-1;
+ const reverse=ffPhase>=3&&ffPhase<6,q=ffPhase<0?0:clamp(ffElapsed/FF_DURATION[ffPhase],0,1),activeColor=reverse?'#79519a':'#208366';
+ for(let l=0;l<3;l++)for(let j=0;j<P[l+1].length;j++)for(let i=0;i<P[l].length;i++){
+   const a=P[l][i],b=P[l+1][j],idx=classifierComparison.index(l,j,i),w=f.weights[idx],
+         col=w>=0?'#427d9d':'#bf825e',active=layer===l,wide=.65+Math.min(3.8,Math.abs(w)*.8);
+   ln(g,a,b,active?col:col+'65',wide);
+   if(active){
+     // Magnitude of the actual sample's forward or reverse contribution.
+     const magnitude=reverse?Math.abs(w*f.deltas[l][j]):Math.abs(w*f.activations[l][i]);
+     const p=reverse?1-q:q,loc=[a[0]+p*(b[0]-a[0]),a[1]+p*(b[1]-a[1])];
+     if(magnitude>1e-10){circ(g,loc,2.1+Math.min(2.1,Math.sqrt(magnitude)),activeColor,'#ffffffb0')}
+   }
+ }
+ P.forEach((row,l)=>{
+   txt(g,['Input','Hidden 1','Hidden 2','Output'][l],40+l*100,19,'center',12,'#526779');
+   row.forEach((p,j)=>{
+     const v=f.activations[l][j],isActive=layer>=0&&(l===layer||l===layer+1),
+       delta=reverse&&l>0&&l===layer+1, shade=Math.min(1,Math.abs(v)),r=16.5;
+     const color=ffPhase===6?'#e0efe9':isActive?'#e5eff4':'#f5f8fa';
+     circ(g,p,r,color,isActive?activeColor:'#6c8393');
+     if(shade>.55&&l>0){circ(g,p,r-3,v>=0?'#d4e7ef':'#f3dfd1')}
+     txt(g,v.toFixed(2),p[0],p[1]-(delta?5:0),'center',11,'#233d50');
+     if(delta)txt(g,'δ '+f.deltas[l-1][j].toFixed(2),p[0],p[1]+7,'center',8,'#79519a');
+   });
+ });
+ // Phase progress is graphical; numerical state remains exact.
+ const barX=18,barY=246,barW=344,n=f.stopped&&ffPhase<3?3:7;
+ for(let i=0;i<n;i++){let x=barX+i*(barW/n);g.fillStyle=i===ffPhase?(reverse?'#79519a':ffPhase===6?'#2d7558':'#208366'):i<ffPhase?'#94b4c1':'#dfe8ec';g.fillRect(x,barY,(barW/n)-3,4)}
+ txt(g,ffPhase<0?'Ready · press Play both':FF_STAGES[ffPhase],W/2,265,'center',11,'#354c5c');
+ const values={ffEpoch:f.epoch,ffLoss:ffNumber(f.loss),ffAccuracy:(100*f.accuracy).toFixed(1)+'%',ffPrediction:ffNumber(f.activations[3][0]),ffTarget:f.target,ffInput:f.input.map(x=>x.toFixed(2)).join(', '),ffState:f.stopped?'Training stopped · '+f.stopped+(ffPhase===6?'':' · forward inference only'):(ffPhase===6?'Applied Δθ · norm '+(f.step===null?'—':ffNumber(f.step)):running?'Learning · full-batch updates':'Paused')};
+ for(const [id,v] of Object.entries(values)){const el=by(id);if(el.textContent!==String(v))el.textContent=String(v)}
+ by('ffUpdate').disabled=!!f.stopped;
+}
+by('ffUpdate').onclick=()=>{stop();ffCapture();if(!ffFrame.stopped){ffApply();ffPhase=6;ffElapsed=0}render()};
+by('ffReset').onclick=()=>{stop();classifierComparison.reset();ffDirty=false;ffResetCycle();render()};
+window.neuralComparison={
+ enter(){ffResetCycle();drawFeed()},
+ leave(){stop();if(ffDirty){classifierComparison.sync();ffDirty=false}}
+};
 const sceneW=640,sceneH=510,sceneX=320,sceneY=251;
 function project(v){
  const az=+by('spAz').value*Math.PI/180,el=+by('spEl').value*Math.PI/180;
@@ -381,14 +482,14 @@ function report(){
   for(const [id,v] of Object.entries({spMetricN:N,spMetricE:G.edges.length,spMetricT:time.toFixed(2),spMetricS:totalSpikes,spSelID:sel+1,spSelType:G.inh[sel]?'Inhibitory':'Excitatory',spSelOut:ks[sel],spSelIn:G.indeg[sel],spSelCount:counts[sel],spSelState:valueAt(sel,time).toFixed(3)}))by(id).textContent=String(v);
 }
 
-function render(){drawSpatial();drawRaster();drawTrace();report()}
-function stop(){running=false;if(raf)cancelAnimationFrame(raf);raf=0;by('spRun').textContent=time>=MAXTIME?'Reset to continue':'Start simulation';by('spRun').disabled=time>=MAXTIME}
-function tick(w){if(!running)return;if(lastWall){advance(Math.min(.06,(w-lastWall)/1000)*(+by('spSpeed').value))}lastWall=w;if(w-lastDraw>=33||!running){render();lastDraw=w}if(running)raf=requestAnimationFrame(tick)}
+function render(){drawSpatial();drawRaster();drawTrace();drawFeed();report()}
+function stop(){running=false;if(raf)cancelAnimationFrame(raf);raf=0;by('spRun').textContent=time>=MAXTIME?'Reset neural activity':'Play both';by('spRun').disabled=time>=MAXTIME}
+function tick(w){if(!running)return;if(lastWall){const dt=Math.min(.06,(w-lastWall)/1000);advance(dt*(+by('spSpeed').value));if(running)ffAdvance(dt)}lastWall=w;if(w-lastDraw>=33||!running){render();lastDraw=w}if(running)raf=requestAnimationFrame(tick)}
 function select(i){sel=clamp(Math.round(i),0,N-1);by('spNeuron').value=sel+1;render()}
-function start(){if(running){stop();render();return}if(time>=MAXTIME)return;running=true;lastWall=0;lastDraw=0;by('spRun').textContent='Pause simulation';raf=requestAnimationFrame(tick)}
+function start(){if(running){stop();render();return}if(time>=MAXTIME)return;running=true;lastWall=0;lastDraw=0;by('spRun').textContent='Pause both';raf=requestAnimationFrame(tick)}
 by('spRun').onclick=start;by('spStep').onclick=()=>{stop();advance(.1);render()};
 by('spStim').onclick=()=>{if(time<MAXTIME){deliver(sel,time,1.1);render()}};
-by('spReset').onclick=()=>{stop();resetDynamics();by('spRun').disabled=false;by('spRun').textContent='Start simulation';render()};
+by('spReset').onclick=()=>{stop();resetDynamics();by('spRun').disabled=false;by('spRun').textContent='Play both';render()};
 by('spNeuron').onchange=()=>{if(Number.isFinite(+by('spNeuron').value))select(+by('spNeuron').value-1)};
 for(let k of ['spAz','spEl','spEdges','spZoom','spNodeScale','spOpacity'])by(k).oninput=drawSpatial;
 by('spViewReset').onclick=()=>{for(let [id,v] of Object.entries({spAz:-32,spEl:22,spZoom:1,spNodeScale:1.05,spOpacity:.65,spEdges:'all'}))by(id).value=v;drawSpatial()};
@@ -403,13 +504,14 @@ resetDynamics();advance(1.5);by('spNeuron').value=sel+1;drawFeed();drawDegree();
 
 </script><script>(function workspaces(){
   const links=[...document.querySelectorAll('[data-workspace]')],sections=links.map(a=>document.getElementById(a.dataset.workspace)),toolbar=document.getElementById('annToolbar'),annIds=new Set(['experiment','landscape','calculus']);
+  let previousWorkspace=null;
   function activate(id,scroll){
     if(!sections.some(s=>s.id===id))id='experiment';
     for(const s of sections)s.hidden=s.id!==id;
     for(const a of links){if(a.dataset.workspace===id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
     toolbar.hidden=!annIds.has(id);
     if(!annIds.has(id)&&typeof pause==='function'&&typeof running!=='undefined'&&running){pause();render(false)}
-    const sp=document.getElementById('spRun');if(id!=='spatial-networks'&&sp.textContent==='Pause simulation')sp.click();
+    if(window.neuralComparison&&id!==previousWorkspace){if(previousWorkspace==='spatial-networks')window.neuralComparison.leave();if(id==='spatial-networks')window.neuralComparison.enter()}previousWorkspace=id;
     if(scroll)document.querySelector('.jump').scrollIntoView({block:'start',behavior:'auto'});
   }
   for(const a of links)a.addEventListener('click',e=>{e.preventDefault();if(location.hash!==a.hash)history.pushState(null,'',a.hash);activate(a.dataset.workspace,true)});
